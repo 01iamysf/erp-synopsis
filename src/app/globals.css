@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where([data-theme=dark], [data-theme=dark] *));
+
+@theme {
+  --font-sans: Inter, "Segoe UI", Arial, sans-serif;
+  --color-navy: #142237;
+  --color-navy-hover: #1c2e48;
+  --color-navy-border: #2b3b50;
+  --color-brand: #2563eb;
+  --color-brand-hover: #1d4ed8;
+}
+
+:root {
+  color-scheme: light;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 100px;
+}
+
+@media print {
+  body {
+    background: white !important;
+    color: #111 !important;
+    font-size: 11pt !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  body.print-invoice-mode .erp-shell-container {
+    display: none !important;
+  }
+  body.print-invoice-mode .print-invoice-sheet {
+    display: block !important;
+  }
+}

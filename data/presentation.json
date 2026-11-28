@@ -1,0 +1,102 @@
+[
+  {
+    "title": "TradeFlow ERP",
+    "kicker": "Simplifying Business Operations.",
+    "text": "A product concept by TheBackends. Research and interactive prototype; not a launched ERP."
+  },
+  {
+    "title": "What is ERP?",
+    "kicker": "Enterprise Resource Planning",
+    "text": "Connected purchases, stock, sales, money and accounting in one system."
+  },
+  {
+    "title": "The daily friction",
+    "kicker": "Scattered records create blind spots",
+    "text": "Repeated entry, uncertain stock and overlooked dues slow down a trading business."
+  },
+  {
+    "title": "One connected workflow",
+    "kicker": "Enter once. Trace each change.",
+    "text": "Link accepted goods to inventory, posted invoices to customer balances, and payments to documents."
+  },
+  {
+    "title": "Start with one wholesale segment",
+    "kicker": "Electrical wholesale as a starting hypothesis",
+    "text": "Interview owners and staff before expanding to other trading sectors."
+  },
+  {
+    "title": "From purchase to payment",
+    "kicker": "Order → receive → bill → sell → collect",
+    "text": "An order is a promise. Accepted receipt changes stock. Posting changes balances."
+  },
+  {
+    "title": "A focused product suite",
+    "kicker": "Master data + operations + reporting",
+    "text": "Products, parties, purchases, inventory, sales, payments and educational accounting."
+  },
+  {
+    "title": "Explore the interactive prototype",
+    "kicker": "Try a complete business flow",
+    "text": "Create an order, receive goods, post a sale and allocate a partial payment."
+  },
+  {
+    "title": "Stock, cash and profit differ",
+    "kicker": "100 bought, 30 sold, 70 remaining",
+    "text": "At ₹100 cost and ₹150 selling price, 30 units yield ₹1,500 gross profit before other expenses, with illustrative zero tax."
+  },
+  {
+    "title": "Two architectures, clearly separated",
+    "kicker": "Current blueprint / future production",
+    "text": "Core PHP and JSON produce this site. Laravel, MySQL and reviewed transaction services are proposed for production."
+  },
+  {
+    "title": "A learning-to-pilot roadmap",
+    "kicker": "Illustrative 26 weeks",
+    "text": "Research → foundation → master data → purchases → sales → accounting → testing → deployment → pilot."
+  },
+  {
+    "title": "Compete through validated needs",
+    "kicker": "Established alternatives already exist",
+    "text": "Validate simpler workflows, scoped customization, training and support. Do not assume superiority."
+  },
+  {
+    "title": "Web and desktop strategy",
+    "kicker": "Deployment follows the customer",
+    "text": "Web supports shared access. Desktop packaging and offline synchronization are separate decisions."
+  },
+  {
+    "title": "An illustrative revenue model",
+    "kicker": "Subscriptions and scoped services",
+    "text": "Sample ₹999 / ₹2,499 monthly plans and ₹5,000 setup are validation inputs, not finalized offers."
+  },
+  {
+    "title": "Implementation is part of the product",
+    "kicker": "Configure → migrate → verify → go live",
+    "text": "Customer acceptance and reconciled opening records are prerequisites."
+  },
+  {
+    "title": "Train people for their role",
+    "kicker": "Practice using fictional records",
+    "text": "Sales creates invoices; warehouse receives goods; accounting reconciles balances; owners read reports."
+  },
+  {
+    "title": "Technical and IT support",
+    "kicker": "Define support before selling it",
+    "text": "Troubleshooting, updates and recovery; optional printer, scanner and network work under agreed scope."
+  },
+  {
+    "title": "Expand only with evidence",
+    "kicker": "A modular future",
+    "text": "Tally, multiple warehouses, portals, CRM and automation need independent feasibility and testing."
+  },
+  {
+    "title": "Address the risks early",
+    "kicker": "Demand, accounting, security and delivery",
+    "text": "Interview early, review with professionals, test failure cases and limit the initial scope."
+  },
+  {
+    "title": "Decisions to move forward",
+    "kicker": "Approve research and MVP discovery",
+    "text": "Choose one industry, validate the problem, review rules and architecture, then fund a controlled pilot."
+  }
+]

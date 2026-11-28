@@ -1,0 +1,1344 @@
+[
+  {
+    "id": 1,
+    "title": "Business fundamentals",
+    "category": "Business",
+    "module": "Sales and purchases",
+    "example": "A wholesaler buys 100 bulbs for ₹100 each and sells 30 for ₹150 each. Revenue is ₹4,500; product cost is ₹3,000; gross profit is ₹1,500 before other costs.",
+    "exercise": "Explain why collecting only ₹2,000 does not make sales revenue ₹2,000.",
+    "quiz": {
+      "question": "What is revenue in the example?",
+      "options": [
+        "₹4,500",
+        "₹2,000",
+        "₹1,500"
+      ],
+      "answer": 0,
+      "explanation": "Revenue measures sales earned; receipts measure money collected."
+    },
+    "level": "Foundation",
+    "terms": [
+      {
+        "term": "Business",
+        "definition": "An organization that provides goods or services in exchange for income."
+      },
+      {
+        "term": "Wholesale",
+        "definition": "Selling goods in trade quantities, commonly to other businesses."
+      },
+      {
+        "term": "Retail",
+        "definition": "Selling goods to the final user, usually in smaller quantities."
+      },
+      {
+        "term": "Distribution",
+        "definition": "Moving goods from makers or sources through a sales network."
+      },
+      {
+        "term": "Trading",
+        "definition": "Buying and reselling goods without manufacturing them."
+      },
+      {
+        "term": "B2B",
+        "definition": "Business to business: one business sells to another."
+      },
+      {
+        "term": "B2C",
+        "definition": "Business to consumer: a business sells to an individual end user."
+      },
+      {
+        "term": "Customer",
+        "definition": "A person or business that buys from you."
+      },
+      {
+        "term": "Supplier",
+        "definition": "A person or business that provides goods or services to you."
+      },
+      {
+        "term": "Vendor",
+        "definition": "Another name for a seller or supplier."
+      },
+      {
+        "term": "Party",
+        "definition": "A customer or supplier participating in a transaction."
+      },
+      {
+        "term": "Purchase",
+        "definition": "An acquisition of goods or services from a supplier."
+      },
+      {
+        "term": "Sale",
+        "definition": "A transfer of goods or services to a customer for an agreed price."
+      },
+      {
+        "term": "Revenue",
+        "definition": "Income earned from sales before deducting expenses."
+      },
+      {
+        "term": "Expense",
+        "definition": "A cost consumed in operating a business during a period."
+      },
+      {
+        "term": "Profit",
+        "definition": "Income remaining after the relevant costs have been deducted."
+      },
+      {
+        "term": "Loss",
+        "definition": "The amount by which relevant costs exceed income."
+      },
+      {
+        "term": "Business transaction",
+        "definition": "An event with a measurable business effect, such as a sale or payment."
+      },
+      {
+        "term": "Financial year",
+        "definition": "The reporting period used to group business accounts."
+      },
+      {
+        "term": "Business operations",
+        "definition": "The recurring work needed to run the company."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "ERP fundamentals",
+    "category": "ERP",
+    "module": "All modules",
+    "example": "The purchase team creates an order. The warehouse receives it. Sales sees the accepted stock without retyping the delivery.",
+    "exercise": "Separate five master records from five transaction records.",
+    "quiz": {
+      "question": "Which is master data?",
+      "options": [
+        "A product SKU",
+        "Today’s invoice",
+        "A payment receipt"
+      ],
+      "answer": 0,
+      "explanation": "A product is reused by transactions; an invoice records a particular event."
+    },
+    "level": "Foundation",
+    "terms": [
+      {
+        "term": "ERP",
+        "definition": "Enterprise Resource Planning: software that connects business activities through shared records."
+      },
+      {
+        "term": "CRM",
+        "definition": "Customer Relationship Management: tools for leads, relationships and follow-up."
+      },
+      {
+        "term": "POS",
+        "definition": "Point of Sale: a checkout system used where sales are completed."
+      },
+      {
+        "term": "Accounting software",
+        "definition": "Software primarily organized around recording and reporting financial transactions."
+      },
+      {
+        "term": "Module",
+        "definition": "A focused part of a larger system, such as inventory or sales."
+      },
+      {
+        "term": "Master data",
+        "definition": "Reusable reference records such as products and customers."
+      },
+      {
+        "term": "Transaction data",
+        "definition": "Records of specific events such as invoices and receipts."
+      },
+      {
+        "term": "Business logic",
+        "definition": "Rules implemented in software to produce valid business outcomes."
+      },
+      {
+        "term": "Business rule",
+        "definition": "A condition the business requires, such as no sale beyond available stock."
+      },
+      {
+        "term": "Workflow",
+        "definition": "An agreed sequence of work and responsibility."
+      },
+      {
+        "term": "Approval",
+        "definition": "An authorized review before a document may proceed."
+      },
+      {
+        "term": "Document status",
+        "definition": "A label describing a document stage, such as draft or posted."
+      },
+      {
+        "term": "Automation",
+        "definition": "Software carrying out repeatable steps when defined conditions are met."
+      },
+      {
+        "term": "MIS reports",
+        "definition": "Management Information System reports that summarize operations for decisions."
+      },
+      {
+        "term": "User role",
+        "definition": "A named set of responsibilities assigned to a user."
+      },
+      {
+        "term": "Permission",
+        "definition": "An allowed action on a particular resource."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Business documents",
+    "category": "ERP",
+    "module": "Purchases and sales",
+    "example": "Order 100 units, accept 60 on one goods receipt and 40 on another. A supplier bill records the debt. A customer quotation creates neither stock movement nor debt.",
+    "exercise": "Draw each document and mark whether it changes stock, money, both or neither.",
+    "quiz": {
+      "question": "Which event increases available stock?",
+      "options": [
+        "Creating a purchase order",
+        "Accepting a goods receipt",
+        "Sending a quotation"
+      ],
+      "answer": 1,
+      "explanation": "The warehouse must accept delivered goods before stock increases."
+    },
+    "level": "Foundation",
+    "terms": [
+      {
+        "term": "Quotation",
+        "definition": "An offer stating proposed items, prices and validity; it does not post stock."
+      },
+      {
+        "term": "Proforma invoice",
+        "definition": "A preliminary commercial document describing a proposed sale, not the final posted invoice."
+      },
+      {
+        "term": "Sales order",
+        "definition": "A record of a customer’s agreed request before fulfillment."
+      },
+      {
+        "term": "Purchase order",
+        "definition": "A request to a supplier for specified goods at agreed terms; it does not receive stock."
+      },
+      {
+        "term": "Goods receipt note",
+        "definition": "GRN: a record of counted and accepted incoming goods; it increases stock."
+      },
+      {
+        "term": "Delivery challan",
+        "definition": "A document accompanying a movement or delivery of goods."
+      },
+      {
+        "term": "Purchase bill",
+        "definition": "The supplier invoice recorded as an amount payable, separate from physical receipt."
+      },
+      {
+        "term": "Sales invoice",
+        "definition": "A document recording a sale and the customer’s amount owed; posting affects stock in this demo."
+      },
+      {
+        "term": "Payment receipt",
+        "definition": "Evidence that money was received, with its allocation reference."
+      },
+      {
+        "term": "Credit note",
+        "definition": "A document reducing a customer’s charge, commonly for an accepted sales return."
+      },
+      {
+        "term": "Debit note",
+        "definition": "A document recording a claim or adjustment against a supplier, such as a purchase return."
+      },
+      {
+        "term": "Sales return",
+        "definition": "Goods returned by a customer, validated against the original sale."
+      },
+      {
+        "term": "Purchase return",
+        "definition": "Goods sent back to a supplier, validated against the original purchase."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Inventory management",
+    "category": "Inventory",
+    "module": "Inventory",
+    "example": "Opening 20 + receipt 100 − sale 30 − damage 2 = 88 available units. Every change has a source reference. At fixed ₹100 standard cost, available stock is valued at ₹8,800 in this demo.",
+    "exercise": "Compare FIFO with weighted-average costing when two deliveries have different costs.",
+    "quiz": {
+      "question": "Should a damaged returned item become sellable stock?",
+      "options": [
+        "Always",
+        "Only if it is paid for",
+        "No, record its condition separately"
+      ],
+      "answer": 2,
+      "explanation": "A damaged return must not silently increase saleable quantities."
+    },
+    "level": "Foundation",
+    "terms": [
+      {
+        "term": "Product",
+        "definition": "A distinct item bought, stocked or sold."
+      },
+      {
+        "term": "SKU",
+        "definition": "Stock Keeping Unit: a unique internal code identifying a product."
+      },
+      {
+        "term": "Product category",
+        "definition": "A grouping of related products for organization and filtering."
+      },
+      {
+        "term": "Unit of measurement",
+        "definition": "The quantity basis such as piece, box or kilogram."
+      },
+      {
+        "term": "Opening stock",
+        "definition": "Stock available when the reporting period or system begins."
+      },
+      {
+        "term": "Closing stock",
+        "definition": "Stock remaining at the end of the reporting period."
+      },
+      {
+        "term": "Stock in",
+        "definition": "An accepted quantity added to inventory."
+      },
+      {
+        "term": "Stock out",
+        "definition": "A quantity removed from inventory for a documented reason."
+      },
+      {
+        "term": "Stock on hand",
+        "definition": "Physical quantity currently recorded in stock."
+      },
+      {
+        "term": "Available stock",
+        "definition": "Quantity eligible for sale after reservations or exclusions."
+      },
+      {
+        "term": "Reserved stock",
+        "definition": "Quantity set aside for a specific requirement and unavailable to other orders."
+      },
+      {
+        "term": "Minimum stock",
+        "definition": "A planned lower stock level used to reduce shortage risk."
+      },
+      {
+        "term": "Reorder level",
+        "definition": "A threshold that prompts replenishment review."
+      },
+      {
+        "term": "Stock adjustment",
+        "definition": "An authorized correction of quantity with a reason and reference."
+      },
+      {
+        "term": "Stock ledger",
+        "definition": "A chronological record of quantity changes and balances."
+      },
+      {
+        "term": "Inventory valuation",
+        "definition": "Assigning a monetary value to inventory using a consistent costing policy."
+      },
+      {
+        "term": "FIFO",
+        "definition": "First In, First Out: costing that consumes the earliest cost layers first."
+      },
+      {
+        "term": "Weighted average costing",
+        "definition": "A costing method that divides total eligible inventory cost by its quantity."
+      },
+      {
+        "term": "Warehouse",
+        "definition": "A physical or logical location where goods are stored."
+      },
+      {
+        "term": "Stock transfer",
+        "definition": "A documented movement between stock locations."
+      },
+      {
+        "term": "Batch number",
+        "definition": "An identifier for a group of goods produced or received together."
+      },
+      {
+        "term": "Serial number",
+        "definition": "A unique identifier for an individual physical item."
+      },
+      {
+        "term": "Barcode",
+        "definition": "A machine-readable representation of an item or tracking identifier."
+      },
+      {
+        "term": "Damaged goods",
+        "definition": "Items whose condition prevents normal sale or requires separate review."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Accounting fundamentals",
+    "category": "Accounting",
+    "module": "Accounting",
+    "example": "Credit sale: debit receivables ₹10,000 and credit sales ₹10,000. Receive ₹4,000: debit bank and credit receivables ₹4,000. The customer still owes ₹6,000. Record inventory cost separately as debit cost of goods sold and credit inventory.",
+    "exercise": "Post a supplier bill, supplier payment, cash sale and sales return. Check both sides of each journal.",
+    "quiz": {
+      "question": "What is the remaining receivable?",
+      "options": [
+        "₹10,000",
+        "₹6,000",
+        "₹4,000"
+      ],
+      "answer": 1,
+      "explanation": "The sale creates ₹10,000 due and the receipt reduces it by ₹4,000."
+    },
+    "level": "Foundation",
+    "terms": [
+      {
+        "term": "Accounting",
+        "definition": "Recording, classifying and interpreting financial events."
+      },
+      {
+        "term": "Bookkeeping",
+        "definition": "Maintaining the underlying records of financial transactions."
+      },
+      {
+        "term": "Assets",
+        "definition": "Resources controlled by the business, such as cash or inventory."
+      },
+      {
+        "term": "Liabilities",
+        "definition": "Obligations owed to other parties."
+      },
+      {
+        "term": "Equity",
+        "definition": "The residual interest in assets after liabilities."
+      },
+      {
+        "term": "Capital",
+        "definition": "Owner investment or funding committed to the business."
+      },
+      {
+        "term": "Gross profit",
+        "definition": "Net sales less cost of goods sold, before other operating expenses."
+      },
+      {
+        "term": "Net profit",
+        "definition": "Income remaining after all applicable expenses for the period."
+      },
+      {
+        "term": "Cost of goods sold",
+        "definition": "The carrying cost of the goods sold during the period."
+      },
+      {
+        "term": "Accounts receivable",
+        "definition": "Amounts customers owe for recognized sales."
+      },
+      {
+        "term": "Accounts payable",
+        "definition": "Amounts owed to suppliers for recognized purchases or services."
+      },
+      {
+        "term": "Debit",
+        "definition": "The left side of a journal; its effect depends on the account type."
+      },
+      {
+        "term": "Credit",
+        "definition": "The right side of a journal; it is not a synonym for profit or incoming cash."
+      },
+      {
+        "term": "Double-entry accounting",
+        "definition": "Recording each financial event with equal total debits and credits."
+      },
+      {
+        "term": "Journal",
+        "definition": "The chronological collection of accounting entries."
+      },
+      {
+        "term": "Journal entry",
+        "definition": "A balanced record showing which accounts a financial event affects."
+      },
+      {
+        "term": "Ledger",
+        "definition": "The transaction history and balance for an account."
+      },
+      {
+        "term": "General ledger",
+        "definition": "The complete collection of financial accounts and their postings."
+      },
+      {
+        "term": "Chart of accounts",
+        "definition": "The organized list of account names and types."
+      },
+      {
+        "term": "Voucher",
+        "definition": "A referenced accounting document supporting a posting."
+      },
+      {
+        "term": "Opening balance",
+        "definition": "An account’s balance at the beginning of the period."
+      },
+      {
+        "term": "Closing balance",
+        "definition": "An account’s balance at the end of the period."
+      },
+      {
+        "term": "Trial balance",
+        "definition": "A listing of ledger balances used to check debit/credit equality; equality alone does not prove correctness."
+      },
+      {
+        "term": "Profit and loss statement",
+        "definition": "A report of income and expenses for a period."
+      },
+      {
+        "term": "Balance sheet",
+        "definition": "A statement of assets, liabilities and equity at a point in time."
+      },
+      {
+        "term": "Cash flow",
+        "definition": "Movement of cash into and out of the business."
+      },
+      {
+        "term": "Bank reconciliation",
+        "definition": "Comparing recorded bank transactions with bank statements and explaining differences."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Indian taxation fundamentals",
+    "category": "GST",
+    "module": "Tax configuration",
+    "example": "Teaching example only: a ₹1,000 taxable amount with an entered 10% illustrative tax produces ₹100 tax and ₹1,100 total. This is not a claimed applicable GST rate. Verify production treatment using current official GST guidance and a qualified accountant.",
+    "exercise": "Separate taxable value from tax and explain why collected tax is not sales revenue.",
+    "quiz": {
+      "question": "Does the demonstration rate establish legal tax treatment?",
+      "options": [
+        "Yes",
+        "No",
+        "Only for cash sales"
+      ],
+      "answer": 1,
+      "explanation": "Actual rates, place-of-supply treatment, thresholds and obligations need current professional verification."
+    },
+    "level": "Foundation",
+    "terms": [
+      {
+        "term": "GST",
+        "definition": "Goods and Services Tax: India’s indirect tax framework for supplies of goods and services."
+      },
+      {
+        "term": "GSTIN",
+        "definition": "Goods and Services Tax Identification Number: a registration identifier."
+      },
+      {
+        "term": "CGST",
+        "definition": "Central Goods and Services Tax: the central component in applicable GST treatment."
+      },
+      {
+        "term": "SGST",
+        "definition": "State Goods and Services Tax: a state component in applicable GST treatment."
+      },
+      {
+        "term": "IGST",
+        "definition": "Integrated Goods and Services Tax: a component used for applicable inter-state and other specified supplies."
+      },
+      {
+        "term": "HSN",
+        "definition": "Harmonized System of Nomenclature: a classification system used for goods."
+      },
+      {
+        "term": "SAC",
+        "definition": "Services Accounting Code: a classification used for services."
+      },
+      {
+        "term": "Taxable value",
+        "definition": "The value on which a tax calculation is based under applicable rules."
+      },
+      {
+        "term": "Input tax credit",
+        "definition": "Eligible tax on inputs that may be credited under applicable conditions; eligibility is not automatic."
+      },
+      {
+        "term": "Tax invoice",
+        "definition": "An invoice meeting the applicable tax-document requirements."
+      },
+      {
+        "term": "E-invoice",
+        "definition": "An electronic invoice process subject to applicable official reporting requirements."
+      },
+      {
+        "term": "E-way bill",
+        "definition": "An electronic goods-movement document required in applicable circumstances."
+      },
+      {
+        "term": "Place of supply",
+        "definition": "The legally determined location used in deciding tax treatment."
+      },
+      {
+        "term": "Tax-inclusive price",
+        "definition": "A quoted price that already includes the stated tax."
+      },
+      {
+        "term": "Tax-exclusive price",
+        "definition": "A quoted price to which tax is added."
+      },
+      {
+        "term": "Tax rounding",
+        "definition": "The defined precision and rounding policy applied to tax calculations."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Tally fundamentals",
+    "category": "Tally",
+    "module": "Future integration",
+    "example": "In a fictional Tally company, create a customer ledger and stock item, enter a credit sale, record a receipt and compare outstanding and stock summary reports. Do not use live company data for exercises.",
+    "exercise": "Map a TradeFlow invoice ID to a Tally voucher reference, then retry without creating a duplicate.",
+    "quiz": {
+      "question": "What should happen when the same voucher is synchronized twice?",
+      "options": [
+        "Create two sales",
+        "Prevent a duplicate",
+        "Delete the original"
+      ],
+      "answer": 1,
+      "explanation": "A stable external reference and reconciliation prevent duplicate posting."
+    },
+    "level": "Foundation",
+    "terms": [
+      {
+        "term": "TallyPrime",
+        "definition": "A business management product for accounting, inventory and related business workflows."
+      },
+      {
+        "term": "Company creation",
+        "definition": "Setting up a separate set of business books and configuration."
+      },
+      {
+        "term": "Ledger creation",
+        "definition": "Creating an account used to classify and track transactions."
+      },
+      {
+        "term": "Stock items",
+        "definition": "Inventory master records used in purchase and sales documents."
+      },
+      {
+        "term": "Units",
+        "definition": "Measurement definitions used to interpret item quantities."
+      },
+      {
+        "term": "Sales voucher",
+        "definition": "An accounting document recording a sale."
+      },
+      {
+        "term": "Purchase voucher",
+        "definition": "An accounting document recording a purchase."
+      },
+      {
+        "term": "Receipt voucher",
+        "definition": "A document recording money received."
+      },
+      {
+        "term": "Payment voucher",
+        "definition": "A document recording money paid."
+      },
+      {
+        "term": "Journal voucher",
+        "definition": "A document for accounting adjustments not represented by another voucher type."
+      },
+      {
+        "term": "Day Book",
+        "definition": "A chronological view of recorded business transactions."
+      },
+      {
+        "term": "Stock summary",
+        "definition": "A report summarizing item quantities and values."
+      },
+      {
+        "term": "Outstanding reports",
+        "definition": "Reports listing amounts still due from customers or to suppliers."
+      },
+      {
+        "term": "Data mapping",
+        "definition": "Matching fields and identifiers between two systems."
+      },
+      {
+        "term": "Voucher mapping",
+        "definition": "Matching source document types and accounts to target accounting vouchers."
+      },
+      {
+        "term": "Duplicate prevention",
+        "definition": "Recognizing a previously processed event and refusing to post it twice."
+      },
+      {
+        "term": "Synchronization",
+        "definition": "Exchanging changes between systems according to defined rules."
+      },
+      {
+        "term": "Reconciliation",
+        "definition": "Comparing independent records and explaining any differences."
+      },
+      {
+        "term": "Integration connector",
+        "definition": "A proposed bridge that translates and transfers data between TradeFlow and Tally; it is not implemented."
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Programming fundamentals",
+    "category": "PHP",
+    "module": "Website and future backend",
+    "example": "A browser sends an HTTP request. PHP chooses a route, loads an array from JSON and renders escaped HTML. JavaScript handles the fictional invoice form.",
+    "exercise": "Write a function that totals integer-paise invoice lines and rejects negative quantities.",
+    "quiz": {
+      "question": "Which format carries structured demo data?",
+      "options": [
+        "CSS",
+        "JSON",
+        "HTML styling"
+      ],
+      "answer": 1,
+      "explanation": "JSON represents arrays and objects for data exchange."
+    },
+    "level": "Intermediate",
+    "terms": [
+      {
+        "term": "HTML",
+        "definition": "HyperText Markup Language: semantic structure for web content."
+      },
+      {
+        "term": "CSS",
+        "definition": "Cascading Style Sheets: presentation and layout rules for HTML."
+      },
+      {
+        "term": "JavaScript",
+        "definition": "The language used here for browser interaction and demo calculations."
+      },
+      {
+        "term": "PHP",
+        "definition": "The server-side language rendering this website and its static build."
+      },
+      {
+        "term": "Functions",
+        "definition": "Reusable named operations with inputs and outputs."
+      },
+      {
+        "term": "Arrays",
+        "definition": "Collections of values or key/value pairs."
+      },
+      {
+        "term": "Classes",
+        "definition": "Definitions of related data and behavior for objects."
+      },
+      {
+        "term": "Objects",
+        "definition": "Instances that hold properties and expose methods."
+      },
+      {
+        "term": "Object-oriented programming",
+        "definition": "Organizing code around objects with focused responsibilities."
+      },
+      {
+        "term": "Error handling",
+        "definition": "Detecting failures and reporting or recovering without leaving partial changes."
+      },
+      {
+        "term": "SQL",
+        "definition": "Structured Query Language: a language for relational database operations."
+      },
+      {
+        "term": "MySQL",
+        "definition": "A relational database proposed for the future ERP; it is not used by this website."
+      },
+      {
+        "term": "Git",
+        "definition": "A distributed version-control tool that records source changes."
+      },
+      {
+        "term": "GitHub",
+        "definition": "A platform for hosting Git repositories and collaborative development."
+      },
+      {
+        "term": "HTTP",
+        "definition": "Hypertext Transfer Protocol: a request/response protocol used on the web."
+      },
+      {
+        "term": "JSON",
+        "definition": "JavaScript Object Notation: a text format for structured data."
+      },
+      {
+        "term": "REST API",
+        "definition": "An HTTP interface organized around resources and defined operations."
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Laravel and backend development",
+    "category": "Software Engineering",
+    "module": "Future backend",
+    "example": "A future invoice route passes a validated request to a controller, which calls a posting service. That service enforces authorization, stock and balanced accounting inside a database transaction.",
+    "exercise": "Trace a request through MVC and identify where business rules belong.",
+    "quiz": {
+      "question": "Where should posting rules shared by several controllers live?",
+      "options": [
+        "A view template",
+        "A business service",
+        "CSS"
+      ],
+      "answer": 1,
+      "explanation": "A focused service centralizes rules so every entry point applies the same checks."
+    },
+    "level": "Intermediate",
+    "terms": [
+      {
+        "term": "MVC",
+        "definition": "Model-View-Controller: separating data, presentation and request coordination."
+      },
+      {
+        "term": "Routing",
+        "definition": "Matching a request path to a defined handler."
+      },
+      {
+        "term": "Controller",
+        "definition": "A handler that prepares data and selects a response."
+      },
+      {
+        "term": "Model",
+        "definition": "The layer representing or retrieving structured application data."
+      },
+      {
+        "term": "View",
+        "definition": "A template presenting prepared data to the user."
+      },
+      {
+        "term": "Middleware",
+        "definition": "Request-processing checks that run around a handler."
+      },
+      {
+        "term": "Blade",
+        "definition": "Laravel’s server-side template system."
+      },
+      {
+        "term": "Livewire",
+        "definition": "A Laravel tool for interactive interfaces driven by server components."
+      },
+      {
+        "term": "Migration",
+        "definition": "A versioned change to a database schema."
+      },
+      {
+        "term": "Seeder",
+        "definition": "A repeatable way to insert initial or test data."
+      },
+      {
+        "term": "Eloquent ORM",
+        "definition": "Laravel’s object-relational mapping layer for database models."
+      },
+      {
+        "term": "Service classes",
+        "definition": "Focused classes implementing reusable application operations."
+      },
+      {
+        "term": "Request validation",
+        "definition": "Checking incoming values against explicit rules before using them."
+      },
+      {
+        "term": "Authentication",
+        "definition": "Verifying who a user is."
+      },
+      {
+        "term": "Authorization",
+        "definition": "Deciding whether that user may perform a specific action."
+      },
+      {
+        "term": "Sessions",
+        "definition": "Server-associated state that links related requests."
+      },
+      {
+        "term": "Queues",
+        "definition": "Background work lists processed outside the immediate request."
+      },
+      {
+        "term": "Events",
+        "definition": "Named occurrences that other parts of an application can react to."
+      },
+      {
+        "term": "Scheduled jobs",
+        "definition": "Tasks triggered at planned times rather than by a user request."
+      },
+      {
+        "term": "Laravel",
+        "definition": "A PHP framework proposed for production to support routing, validation and other backend facilities; not used in this site."
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Database engineering",
+    "category": "Database",
+    "module": "Production transactions",
+    "example": "Two salespeople try to sell the last bulb. Without locking and a transaction, both may succeed. Lock the stock row, recheck availability, post once and commit; the second request must fail cleanly.",
+    "exercise": "Design a unique document-posting key and test rollback after journal creation fails.",
+    "quiz": {
+      "question": "What prevents a half-posted invoice?",
+      "options": [
+        "A browser alert",
+        "An atomic database transaction",
+        "A different button color"
+      ],
+      "answer": 1,
+      "explanation": "A transaction commits all related changes together or rolls them back."
+    },
+    "level": "Intermediate",
+    "terms": [
+      {
+        "term": "Database",
+        "definition": "A managed collection of persistent structured information."
+      },
+      {
+        "term": "Table",
+        "definition": "A structured collection of related rows."
+      },
+      {
+        "term": "Row",
+        "definition": "One record in a table."
+      },
+      {
+        "term": "Column",
+        "definition": "A named attribute shared by the rows of a table."
+      },
+      {
+        "term": "Primary key",
+        "definition": "A unique identifier for a row."
+      },
+      {
+        "term": "Foreign key",
+        "definition": "A reference enforcing a relationship to a row in another table."
+      },
+      {
+        "term": "Relationships",
+        "definition": "Connections such as one customer having many invoices."
+      },
+      {
+        "term": "Normalization",
+        "definition": "Organizing data to reduce duplication and inconsistent updates."
+      },
+      {
+        "term": "Database index",
+        "definition": "A lookup structure that speeds selected queries at a storage/write cost."
+      },
+      {
+        "term": "Unique constraint",
+        "definition": "A database rule that rejects duplicate values in a defined key."
+      },
+      {
+        "term": "Database transaction",
+        "definition": "A unit of work that commits together or rolls back together."
+      },
+      {
+        "term": "Commit",
+        "definition": "Making a transaction’s successful changes durable."
+      },
+      {
+        "term": "Rollback",
+        "definition": "Discarding a transaction’s changes after failure or cancellation."
+      },
+      {
+        "term": "Row locking",
+        "definition": "Controlling concurrent access to rows while a transaction changes them."
+      },
+      {
+        "term": "Race condition",
+        "definition": "An incorrect result caused by the timing of concurrent operations."
+      },
+      {
+        "term": "Concurrency",
+        "definition": "Several operations progressing during overlapping time periods."
+      },
+      {
+        "term": "Idempotency",
+        "definition": "Repeated processing of the same operation has the effect of processing it once."
+      },
+      {
+        "term": "Decimal data types",
+        "definition": "Exact fixed-precision values suitable for monetary storage under a chosen policy."
+      },
+      {
+        "term": "Data integrity",
+        "definition": "The correctness and consistency enforced by rules and constraints."
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Software security",
+    "category": "Security",
+    "module": "Production administration",
+    "example": "A sales user must be authorized for both the action and the business that owns an invoice. Hiding a button is not authorization. The server must reject a direct request for another company’s invoice.",
+    "exercise": "Write tests for a permitted action, a forbidden action and cross-company record access.",
+    "quiz": {
+      "question": "Does the prototype role switch secure data?",
+      "options": [
+        "Yes",
+        "No",
+        "Only after refresh"
+      ],
+      "answer": 1,
+      "explanation": "It only changes frontend visibility; real controls must run on a trusted server."
+    },
+    "level": "Intermediate",
+    "terms": [
+      {
+        "term": "Password hashing",
+        "definition": "A one-way password verification process using an appropriate password-hashing algorithm."
+      },
+      {
+        "term": "HTTPS",
+        "definition": "HTTP protected by TLS to secure data in transit."
+      },
+      {
+        "term": "RBAC",
+        "definition": "Role-Based Access Control: permissions assigned through roles."
+      },
+      {
+        "term": "SQL injection",
+        "definition": "Untrusted input changing the meaning of a database query; use parameterized queries."
+      },
+      {
+        "term": "Cross-site scripting",
+        "definition": "XSS: untrusted content executing as script in another user’s browser."
+      },
+      {
+        "term": "CSRF",
+        "definition": "Cross-Site Request Forgery: inducing an authenticated browser to send an unwanted request."
+      },
+      {
+        "term": "Input validation",
+        "definition": "Checking type, range and business meaning before processing input."
+      },
+      {
+        "term": "Audit logs",
+        "definition": "Traceable records of who changed what and when."
+      },
+      {
+        "term": "Multi-tenancy",
+        "definition": "One application serving multiple distinct businesses."
+      },
+      {
+        "term": "Tenant isolation",
+        "definition": "Preventing one business from accessing another business’s records."
+      },
+      {
+        "term": "Data encryption",
+        "definition": "Transforming data so it requires the appropriate key to read."
+      },
+      {
+        "term": "Backup",
+        "definition": "A separate recoverable copy of data and required configuration."
+      },
+      {
+        "term": "Recovery",
+        "definition": "Restoring service and data after a failure."
+      },
+      {
+        "term": "OWASP fundamentals",
+        "definition": "Widely used application-security guidance covering risks and defensive practices."
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "title": "DevOps and deployment",
+    "category": "DevOps",
+    "module": "Delivery and operations",
+    "example": "GitHub Actions validates the PHP application, generates static HTML and deploys the approved artifact to Pages. A future production release also needs database migration, monitoring and tested recovery.",
+    "exercise": "Describe how to restore a previous release and its compatible database state.",
+    "quiz": {
+      "question": "Can GitHub Pages execute the PHP MVC runtime?",
+      "options": [
+        "Yes",
+        "No, deploy generated HTML",
+        "Only on weekends"
+      ],
+      "answer": 1,
+      "explanation": "Pages serves static files; PHP runs during the build or on a PHP-capable local server."
+    },
+    "level": "Intermediate",
+    "terms": [
+      {
+        "term": "Domain",
+        "definition": "A human-readable internet name."
+      },
+      {
+        "term": "DNS",
+        "definition": "Domain Name System: records that help resolve domain names to services."
+      },
+      {
+        "term": "Hosting",
+        "definition": "Infrastructure that serves an application or files to users."
+      },
+      {
+        "term": "VPS",
+        "definition": "Virtual Private Server: a virtual machine with allocated server resources."
+      },
+      {
+        "term": "Linux",
+        "definition": "An operating-system family commonly used for servers."
+      },
+      {
+        "term": "Apache",
+        "definition": "A web server that can serve PHP through an appropriate runtime setup."
+      },
+      {
+        "term": "Nginx",
+        "definition": "A web server and reverse proxy often paired with PHP-FPM."
+      },
+      {
+        "term": "SSL/TLS",
+        "definition": "Transport encryption protocols; TLS is the modern protocol used by HTTPS."
+      },
+      {
+        "term": "Environment variables",
+        "definition": "Values supplied outside source code to configure a process."
+      },
+      {
+        "term": "Development",
+        "definition": "The environment where engineers build and debug changes."
+      },
+      {
+        "term": "Testing",
+        "definition": "The activity or environment used to verify expected behavior."
+      },
+      {
+        "term": "Staging",
+        "definition": "A pre-release environment resembling production."
+      },
+      {
+        "term": "Production",
+        "definition": "The live environment used for real business operations."
+      },
+      {
+        "term": "CI/CD",
+        "definition": "Continuous Integration and Continuous Delivery or Deployment: automated checks and release steps."
+      },
+      {
+        "term": "GitHub Actions",
+        "definition": "Workflow automation used here to test, build and deploy."
+      },
+      {
+        "term": "Monitoring",
+        "definition": "Observing availability, performance and errors over time."
+      },
+      {
+        "term": "Logs",
+        "definition": "Timestamped records of application or system events."
+      },
+      {
+        "term": "Deployment",
+        "definition": "Releasing an application version into an environment."
+      },
+      {
+        "term": "Versioning",
+        "definition": "Identifying releases and changes so behavior can be traced."
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "title": "Software engineering",
+    "category": "Software Engineering",
+    "module": "Product delivery",
+    "example": "An acceptance criterion says that posting a sale for 30 of 100 units leaves 70 and creates balanced entries. Unit tests check calculations; integration tests check the complete posting; UAT asks staff to verify the agreed workflow.",
+    "exercise": "Write one functional requirement and one measurable non-functional requirement.",
+    "quiz": {
+      "question": "Which test checks an end-to-end business flow across components?",
+      "options": [
+        "Integration testing",
+        "A spelling check",
+        "Only a unit test"
+      ],
+      "answer": 0,
+      "explanation": "Integration tests verify that components collaborate correctly."
+    },
+    "level": "Intermediate",
+    "terms": [
+      {
+        "term": "Requirement gathering",
+        "definition": "Learning and documenting what users need through observation and discussion."
+      },
+      {
+        "term": "SRS",
+        "definition": "Software Requirements Specification: an agreed description of required behavior and constraints."
+      },
+      {
+        "term": "Functional requirements",
+        "definition": "What the system must do."
+      },
+      {
+        "term": "Non-functional requirements",
+        "definition": "Quality constraints such as response time, availability and security."
+      },
+      {
+        "term": "System design",
+        "definition": "Planning components, interfaces, data and their interactions."
+      },
+      {
+        "term": "Software architecture",
+        "definition": "The major structural decisions and boundaries of a system."
+      },
+      {
+        "term": "UI/UX",
+        "definition": "User Interface and User Experience: controls, information flow and how people accomplish tasks."
+      },
+      {
+        "term": "Wireframe",
+        "definition": "A low-detail layout for discussing content and interaction."
+      },
+      {
+        "term": "Prototype",
+        "definition": "A model used to explore behavior before committing to production implementation."
+      },
+      {
+        "term": "MVP",
+        "definition": "Minimum Viable Product: a limited usable product for testing a specific value hypothesis."
+      },
+      {
+        "term": "Software testing",
+        "definition": "Checking behavior and finding discrepancies against requirements."
+      },
+      {
+        "term": "Unit testing",
+        "definition": "Testing a focused function or component in isolation."
+      },
+      {
+        "term": "Integration testing",
+        "definition": "Testing interactions between components."
+      },
+      {
+        "term": "User acceptance testing",
+        "definition": "UAT: intended users verify agreed workflows and acceptance criteria."
+      },
+      {
+        "term": "Debugging",
+        "definition": "Finding and correcting the cause of an observed defect."
+      },
+      {
+        "term": "Refactoring",
+        "definition": "Changing internal structure while preserving intended behavior."
+      },
+      {
+        "term": "Technical debt",
+        "definition": "Future cost created by shortcuts or unresolved design problems."
+      },
+      {
+        "term": "Maintainability",
+        "definition": "How easily software can be understood, repaired and changed."
+      },
+      {
+        "term": "Scalability",
+        "definition": "How a system handles growth under specified workload assumptions."
+      },
+      {
+        "term": "Documentation",
+        "definition": "Written guidance explaining decisions, use and maintenance."
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "title": "Business and product development",
+    "category": "Business Services",
+    "module": "Implementation and support",
+    "example": "A pilot customer needs products migrated, opening balances reconciled, staff trained and a defined support contact. A subscription price alone does not describe all that work.",
+    "exercise": "Draft a change request with scope, acceptance criteria, estimated effort and customer responsibilities.",
+    "quiz": {
+      "question": "Does a subscription imply unlimited customization?",
+      "options": [
+        "Yes",
+        "No",
+        "Only for desktop"
+      ],
+      "answer": 1,
+      "explanation": "Customization requires agreed scope, effort, acceptance and pricing."
+    },
+    "level": "Intermediate",
+    "terms": [
+      {
+        "term": "SaaS",
+        "definition": "Software as a Service: software delivered as an ongoing hosted service."
+      },
+      {
+        "term": "Subscription",
+        "definition": "A recurring payment arrangement for an agreed service or access period."
+      },
+      {
+        "term": "Software licensing",
+        "definition": "Terms granting defined rights to use software."
+      },
+      {
+        "term": "Customer acquisition",
+        "definition": "The process and cost of obtaining new customers."
+      },
+      {
+        "term": "Market validation",
+        "definition": "Testing whether a real group of customers has the proposed need and willingness to adopt."
+      },
+      {
+        "term": "Product-market fit",
+        "definition": "Evidence that a product consistently meets a meaningful market need."
+      },
+      {
+        "term": "Customer onboarding",
+        "definition": "Guiding a customer from signup or agreement to useful operation."
+      },
+      {
+        "term": "Software implementation",
+        "definition": "Configuring, migrating, training and verifying software for a customer."
+      },
+      {
+        "term": "Data migration",
+        "definition": "Moving and reconciling approved data between systems."
+      },
+      {
+        "term": "Employee training",
+        "definition": "Teaching staff the workflows relevant to their roles."
+      },
+      {
+        "term": "Technical support",
+        "definition": "Help with software operation, faults and configuration under agreed terms."
+      },
+      {
+        "term": "IT support",
+        "definition": "Assistance with supported devices, installation, printers or networks."
+      },
+      {
+        "term": "AMC",
+        "definition": "Annual Maintenance Contract: an agreement covering defined maintenance services for a year."
+      },
+      {
+        "term": "SLA",
+        "definition": "Service Level Agreement: agreed service measures and responsibilities."
+      },
+      {
+        "term": "Maintenance",
+        "definition": "Ongoing work to keep software supported, correct and usable."
+      },
+      {
+        "term": "Change request",
+        "definition": "A documented proposal to alter agreed behavior or scope."
+      },
+      {
+        "term": "Feature request",
+        "definition": "A proposal for new product functionality."
+      },
+      {
+        "term": "Customization",
+        "definition": "A scoped change to suit a customer’s specific workflow."
+      }
+    ]
+  }
+]

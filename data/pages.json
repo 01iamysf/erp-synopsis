@@ -1,0 +1,634 @@
+{
+  "home": {
+    "title": "One business. One connected flow.",
+    "eyebrow": "PRODUCT BLUEPRINT / THEBACKENDS",
+    "intro": "A clearer way to manage wholesale and distribution. Explore how TradeFlow brings purchases, inventory, sales and payments into one connected workspace.",
+    "sections": [
+      {
+        "title": "Built around the way trade works",
+        "text": "ERP means Enterprise Resource Planning: connected records for everyday business. When a wholesaler receives goods, sells them and collects payment, each team sees the same story.",
+        "items": [
+          "Purchase with confidence|Track orders, accepted deliveries and supplier bills separately.",
+          "Know what is in stock|Every stock change has a document and a reason.",
+          "Keep payments in view|See what customers owe and what is due to suppliers."
+        ]
+      },
+      {
+        "title": "From scattered records to a shared picture",
+        "text": "Separate notebooks and spreadsheets can lead to repeated entry, missing bills and slow reporting. A properly implemented ERP connects records, traces changes and helps teams coordinate. It still depends on accurate data and agreed processes.",
+        "items": []
+      },
+      {
+        "title": "A focused starting point",
+        "text": "Begin with a simple electrical wholesale business. Validate the workflow with real interviews before expanding to hardware, computer accessories, stationery and general trading. Manufacturing, hospitals and pharmaceuticals require specialist analysis.",
+        "items": []
+      },
+      {
+        "title": "Simplifying Business Operations.",
+        "text": "TradeFlow ERP is a proposed product by TheBackends. The current deliverable is a database-free blueprint and interactive demonstration. Web and desktop production applications, subscriptions, deployment and support services remain planned.",
+        "items": [
+          "Current|Research and interactive prototype",
+          "Next|Validated MVP with reviewed accounting",
+          "Later|Controlled pilot and production release"
+        ]
+      }
+    ]
+  },
+  "workflow": {
+    "title": "Follow the business, from order to payment.",
+    "eyebrow": "BUSINESS WORKFLOW",
+    "intro": "Click a step to understand who does the work, what information is needed, and what changes.",
+    "sections": [
+      {
+        "title": "Company setup",
+        "text": "The administrator selects a financial year, units and invoice series. This provides consistent defaults; it does not create sales or stock.",
+        "items": [
+          "Owner|Administrator",
+          "Inputs|Company profile, currency and financial year",
+          "Example|Create fictional Meridian Electricals for training."
+        ]
+      },
+      {
+        "title": "Products, customers and suppliers",
+        "text": "Staff create reusable master records so names and prices do not have to be entered repeatedly.",
+        "items": [
+          "Owner|Manager",
+          "Inputs|SKU, unit, cost and contact details",
+          "Example|Add a 9W LED bulb, a supplier and a retailer."
+        ]
+      },
+      {
+        "title": "Purchase order",
+        "text": "A purchase executive requests goods from a supplier. An order expresses intent; it does not increase stock or create a payable.",
+        "items": [
+          "Owner|Purchase executive",
+          "Inputs|Supplier, product, quantity and agreed rate",
+          "Example|Order 100 bulbs at ₹100 each."
+        ]
+      },
+      {
+        "title": "Goods receipt",
+        "text": "Warehouse staff count and accept the delivery. Only accepted quantities increase stock. Partial receipts leave the rest open.",
+        "items": [
+          "Owner|Warehouse executive",
+          "Inputs|Order reference and accepted quantity",
+          "Example|Receive 60 bulbs now and 40 later."
+        ]
+      },
+      {
+        "title": "Purchase bill",
+        "text": "The accountant checks the supplier invoice against accepted goods. Recording the bill creates the amount owed, without adding stock twice.",
+        "items": [
+          "Owner|Accountant",
+          "Inputs|Receipt and supplier reference",
+          "Example|A bill for 100 bulbs creates ₹10,000 payable in a zero-tax teaching example."
+        ]
+      },
+      {
+        "title": "Quotation and sales order",
+        "text": "Sales staff propose price and quantity. A quote or accepted quote does not reduce stock in this demonstration.",
+        "items": [
+          "Owner|Sales executive",
+          "Inputs|Customer, items, price and validity",
+          "Example|Quote 30 bulbs at ₹150 each."
+        ]
+      },
+      {
+        "title": "Sales invoice",
+        "text": "Posting validates available stock, reduces inventory and records the customer debt and cost of goods sold. A draft has no financial effect.",
+        "items": [
+          "Owner|Sales executive",
+          "Inputs|Customer, dates and invoice lines",
+          "Example|Sell 30 bulbs; 70 remain. Revenue is ₹4,500 and cost is ₹3,000."
+        ]
+      },
+      {
+        "title": "Customer and supplier payments",
+        "text": "Allocate money to a specific posted invoice or recorded bill. Partial payments leave an open balance.",
+        "items": [
+          "Owner|Accountant",
+          "Inputs|Document, amount, date, mode and reference",
+          "Example|Receive ₹2,000; ₹2,500 remains due from the customer."
+        ]
+      },
+      {
+        "title": "Accounting and reports",
+        "text": "Every posted event creates balanced educational entries. Reports read the same records as the dashboard. Document order may vary in a reviewed production workflow.",
+        "items": [
+          "Owner|Accountant and owner",
+          "Inputs|Posted documents and journal lines",
+          "Example|₹1,500 gross profit differs from ₹2,000 cash received."
+        ]
+      }
+    ]
+  },
+  "features": {
+    "title": "A connected suite. A focused first release.",
+    "eyebrow": "FEATURES & MODULES",
+    "intro": "Explore the proposed product scope. Interactive demo capabilities are labelled separately from the production plan.",
+    "sections": [
+      {
+        "title": "Company and business setup",
+        "text": "Company profile, financial year, currency, tax preferences, invoice series and business settings.",
+        "items": [
+          "Planned MVP|Review with pilot customers"
+        ]
+      },
+      {
+        "title": "Users and roles",
+        "text": "Owner, manager, sales, purchasing, warehouse and accountant roles; permissions and activity logs. The demo only simulates visibility.",
+        "items": [
+          "Planned MVP|Review with pilot customers"
+        ]
+      },
+      {
+        "title": "Products",
+        "text": "SKU, categories, units, purchase/selling/wholesale prices, HSN, tax preferences, reorder levels, status and spreadsheet-compatible exchange.",
+        "items": [
+          "Planned MVP|Review with pilot customers"
+        ]
+      },
+      {
+        "title": "Customers and suppliers",
+        "text": "Contacts, billing/shipping address, GST information, opening balances, credit limits, payment terms and ledgers.",
+        "items": [
+          "Planned MVP|Review with pilot customers"
+        ]
+      },
+      {
+        "title": "Purchases",
+        "text": "Purchase orders, approvals, partial goods receipts, purchase bills, returns and supplier payments.",
+        "items": [
+          "Planned MVP|Review with pilot customers"
+        ]
+      },
+      {
+        "title": "Inventory",
+        "text": "Opening/current/available stock, movements, adjustments, damage, valuation and low-stock warnings. Multiple warehouses, barcodes, batches, serials and expiry tracking are future extensions.",
+        "items": [
+          "Planned MVP|Review with pilot customers"
+        ]
+      },
+      {
+        "title": "Sales",
+        "text": "Quotations, orders, cash/credit invoices, discounts, tax calculations, partial payments, printing, PDF via browser, returns and customer pricing.",
+        "items": [
+          "Planned MVP|Review with pilot customers"
+        ]
+      },
+      {
+        "title": "Payments",
+        "text": "Cash, bank and UPI recording, invoice allocation, partial payments, receipts and payment history. This does not process real money.",
+        "items": [
+          "Planned MVP|Review with pilot customers"
+        ]
+      },
+      {
+        "title": "Accounting",
+        "text": "Chart of accounts, journals, ledgers, sales/purchase/receipt/payment vouchers, receivables and payables. Statutory statements, closing and reconciliation need professional review.",
+        "items": [
+          "Planned MVP|Review with pilot customers"
+        ]
+      },
+      {
+        "title": "Reports",
+        "text": "Daily/monthly sales, purchasing, stock valuation, product performance, dues, gross profit, payment history, activity, CSV and print.",
+        "items": [
+          "Planned MVP|Review with pilot customers"
+        ]
+      },
+      {
+        "title": "Security and administration",
+        "text": "Production plan: secure login, authorization, tenant isolation, audit trails, backup/recovery, validation and monitoring. The browser demo provides none of these security guarantees.",
+        "items": [
+          "Future / production requirement|Not a current product capability"
+        ]
+      },
+      {
+        "title": "Custom modules",
+        "text": "Future scope: CRM, HR, payroll, attendance, manufacturing, delivery/dealers/services, POS, Tally, ecommerce, portals, WhatsApp, barcodes and AI insights. Each requires feasibility review and a separate scope.",
+        "items": [
+          "Future / production requirement|Not a current product capability"
+        ]
+      }
+    ]
+  },
+  "architecture": {
+    "title": "Simple today. Engineered for tomorrow.",
+    "eyebrow": "TECHNICAL ARCHITECTURE",
+    "intro": "The current presentation and the future production ERP have different responsibilities and different infrastructure.",
+    "sections": [
+      {
+        "title": "Current website · no database",
+        "text": "Browser request → public/index.php → whitelisted router → controller → content model → JSON → view → HTML. The PHP static builder uses exactly the same rendering path. JavaScript keeps fictional demonstration data in one browser.",
+        "items": []
+      },
+      {
+        "title": "Static delivery",
+        "text": "Core PHP MVC → rendered HTML/CSS/JavaScript → GitHub Actions → GitHub Pages. Pages executes no PHP. URL helpers handle repository subdirectories and custom domains.",
+        "items": []
+      },
+      {
+        "title": "Proposed production system",
+        "text": "Web browser or desktop client → authentication and API → Laravel controllers → business services → MySQL transactions → reports, logs and backups. Proposed tools include PHP, Laravel, Blade, Livewire, Tailwind, REST APIs, Git, automated tests, Linux VPS and Nginx.",
+        "items": []
+      },
+      {
+        "title": "What happens when someone saves?",
+        "text": "Browser form → route → controller → request validation → authorized business service → database transaction → response. Lock affected stock rows, validate the complete operation and roll back all changes if any step fails.",
+        "items": []
+      },
+      {
+        "title": "Conceptual entity relationships",
+        "text": "A primary key identifies one row; a foreign key points to another row. Scope all business data to a business ID. This proposed schema needs engineering review.",
+        "items": [
+          "businesses → users, financial_years, products, customers, suppliers|One business owns many records. users ↔ roles ↔ permissions govern access.",
+          "categories, units → products → stock_balances, stock_movements|One product has many movements; each movement has a source reference.",
+          "suppliers → purchase_orders → purchase_order_items|Orders reference products and do not change stock.",
+          "purchase_orders → goods_receipts → goods_receipt_items|Partial receipts link accepted quantities to order lines.",
+          "suppliers → purchase_bills → purchase_bill_items|Bill lines match receipt lines.",
+          "customers → sales → sale_items|One customer has many invoices; one invoice has many product lines.",
+          "payments → payment_allocations → sales / purchase_bills|A payment can allocate amounts to several documents in production.",
+          "accounts → journal_lines ← journal_entries|Each journal balances total debits and credits.",
+          "returns → return_items → sale_items / purchase_bill_items|Return quantities link to the original line.",
+          "businesses → audit_logs|Record actor, action, time and document for important changes."
+        ]
+      },
+      {
+        "title": "Rules that protect the business",
+        "text": "Never sell unavailable stock. Never silently delete a posted invoice. Use idempotency keys to reject duplicate posting. Validate allocations and returns. Use exact decimal money, balanced entries and atomic transactions.",
+        "items": []
+      },
+      {
+        "title": "Production security and release gates",
+        "text": "Use password hashing, HTTPS, secure sessions, server validation, authorization, tenant isolation, database constraints, encrypted backups, monitoring and tested recovery. Test concurrent sales, unauthorized and cross-company access, duplicate posts, rollback after database failure and backup restoration.",
+        "items": []
+      }
+    ]
+  },
+  "roadmap": {
+    "title": "From research to a controlled pilot.",
+    "eyebrow": "DEVELOPMENT ROADMAP",
+    "intro": "An illustrative 26-week learning and development plan, not a commercial delivery commitment. Readiness may take significantly longer.",
+    "sections": [
+      {
+        "title": "Research and learning",
+        "text": "Interview one wholesale segment; learn accounting, Tally and GST concepts.",
+        "items": [
+          "Duration|Weeks 1–4",
+          "Dependency|Access to pilot candidates",
+          "Deliverable|Interview notes and agreed problem statement",
+          "Acceptance|Customers confirm the top workflow problems.",
+          "Learning|Business and accounting fundamentals",
+          "Status|Research / prototype"
+        ]
+      },
+      {
+        "title": "Project foundation",
+        "text": "Scope MVP, design UX/schema, configure Laravel, login, company and permissions.",
+        "items": [
+          "Duration|Weeks 5–7",
+          "Dependency|Research and learning accepted",
+          "Deliverable|Reviewed architecture and authorized company setup",
+          "Acceptance|Cross-company access tests pass.",
+          "Learning|MVC, security and database design",
+          "Status|Planned"
+        ]
+      },
+      {
+        "title": "Master data",
+        "text": "Products, units, categories, customers and suppliers.",
+        "items": [
+          "Duration|Weeks 8–9",
+          "Dependency|Project foundation accepted",
+          "Deliverable|Validated master record screens",
+          "Acceptance|Unique SKUs and reference integrity are enforced.",
+          "Learning|Data integrity and validation",
+          "Status|Planned"
+        ]
+      },
+      {
+        "title": "Purchasing and inventory",
+        "text": "Orders, partial receipts, bills and stock movements.",
+        "items": [
+          "Duration|Weeks 10–12",
+          "Dependency|Master data accepted",
+          "Deliverable|Purchase-to-stock flow",
+          "Acceptance|Only accepted receipts increase stock.",
+          "Learning|Inventory costing and receipts",
+          "Status|Planned"
+        ]
+      },
+      {
+        "title": "Sales and payments",
+        "text": "Invoices, quotes, allocations, dues and printing.",
+        "items": [
+          "Duration|Weeks 13–15",
+          "Dependency|Purchasing and inventory accepted",
+          "Deliverable|Order-to-cash flow",
+          "Acceptance|Insufficient stock and overpayment are rejected.",
+          "Learning|Sales, allocations and idempotency",
+          "Status|Planned"
+        ]
+      },
+      {
+        "title": "Accounting",
+        "text": "Chart of accounts, journals, costing and ledgers.",
+        "items": [
+          "Duration|Weeks 16–18",
+          "Dependency|Sales and payments accepted",
+          "Deliverable|Accountant-reviewed posting rules",
+          "Acceptance|Journals balance and reconcile to subledgers.",
+          "Learning|Double entry and reconciliation",
+          "Status|Planned"
+        ]
+      },
+      {
+        "title": "Testing and security",
+        "text": "Returns, transaction/concurrency tests, isolation and recovery.",
+        "items": [
+          "Duration|Weeks 19–21",
+          "Dependency|Accounting accepted",
+          "Deliverable|Regression suite and reviewed controls",
+          "Acceptance|Failure and restoration scenarios pass.",
+          "Learning|Concurrency and security testing",
+          "Status|Planned"
+        ]
+      },
+      {
+        "title": "Deployment",
+        "text": "Hosting, HTTPS, monitoring, backups and release rollback.",
+        "items": [
+          "Duration|Weeks 22",
+          "Dependency|Testing and security accepted",
+          "Deliverable|Staging release",
+          "Acceptance|Restore and rollback are demonstrated.",
+          "Learning|Deployment and recovery",
+          "Status|Planned"
+        ]
+      },
+      {
+        "title": "Customer pilot",
+        "text": "Migrate fictional then approved data, train staff and conduct UAT.",
+        "items": [
+          "Duration|Weeks 23–26",
+          "Dependency|Deployment accepted",
+          "Deliverable|Controlled pilot and feedback",
+          "Acceptance|Customer signs off the agreed workflows.",
+          "Learning|Migration and employee training",
+          "Status|Planned"
+        ]
+      },
+      {
+        "title": "Product expansion",
+        "text": "Desktop, Tally, warehouses, CRM, advanced reports and mobile access.",
+        "items": [
+          "Duration|Weeks After pilot",
+          "Dependency|Customer pilot accepted",
+          "Deliverable|Separate validated proposals",
+          "Acceptance|Only approved extensions enter development.",
+          "Learning|Integration and synchronization",
+          "Status|Planned"
+        ]
+      }
+    ]
+  },
+  "business": {
+    "title": "Validate the problem. Then build the business.",
+    "eyebrow": "BUSINESS MODEL",
+    "intro": "A proposed product and service business for Indian wholesalers and distributors. Commercial demand and willingness to pay still need validation.",
+    "sections": [
+      {
+        "title": "Proposed differentiation",
+        "text": "Make everyday workflows clear, keep modules focused, offer scoped customization, flexible web/desktop deployment, guided implementation and role-specific training. Define customer data access/export rights. These are positioning goals, not proven superiority.",
+        "items": []
+      },
+      {
+        "title": "Existing solutions",
+        "text": "Established products already serve this market. Compare workflows with customers using the vendors’ current documentation, without assuming missing features or claiming TradeFlow is better.",
+        "items": [
+          "TallyPrime|Accounting, inventory and business management. https://tallysolutions.com/business-management-software/",
+          "Vyapar|Evaluate the vendor’s billing and business tools against interview needs. https://vyaparapp.in/",
+          "BUSY|Evaluate accounting and business workflows using the vendor’s product information. https://busy.in/",
+          "myBillBook|Review billing and inventory workflows with prospective users. https://mybillbook.in/",
+          "Zoho Books|Online accounting including invoicing and inventory features. https://www.zoho.com/in/books/accounting-software-features/",
+          "TradeFlow ERP|Concept and interactive prototype; no launched production offering."
+        ]
+      },
+      {
+        "title": "Illustrative pricing",
+        "text": "Sample prices for market validation only: Starter ₹999/month; Business ₹2,499/month; initial setup and training ₹5,000 once. Desktop deployments require quotations. Custom modules are scope-based. These are not finalized offers.",
+        "items": []
+      },
+      {
+        "title": "Revenue streams",
+        "text": "Monthly/annual subscriptions, licenses, desktop installation, custom enterprise deployment, setup, training, migration, AMC, priority support, custom modules, third-party integration and optional IT services.",
+        "items": []
+      },
+      {
+        "title": "Customer acquisition",
+        "text": "Start with local market visits and interviews. Demonstrate a relevant workflow; test accountant partnerships, referrals, pilot programs, SEO, digital marketing, LinkedIn outreach and resellers. Measure acquisition cost and retention before scaling.",
+        "items": []
+      },
+      {
+        "title": "Market validation interview",
+        "text": "Ask before committing to full development.",
+        "items": [
+          "Current tools|Which software and spreadsheets do you use?",
+          "Problems|Which repeated tasks consume the most time?",
+          "Operations|How do you track stock and unpaid invoices?",
+          "Preferences|Web or desktop? Which reports and custom features matter?",
+          "Demand|Would you test a prototype, and what would justify paying?"
+        ]
+      },
+      {
+        "title": "Revenue is not profit",
+        "text": "The calculator below is an illustrative scenario. Annual recurring revenue annualizes subscriptions only. Setup income is one-time. Taxes, churn, collection delays, salaries and other costs may change actual results.",
+        "items": []
+      }
+    ]
+  },
+  "platforms": {
+    "title": "One product vision. Several ways to work.",
+    "eyebrow": "WEB & DESKTOP",
+    "intro": "Choose deployment around customer needs. Desktop packaging alone does not provide offline operation.",
+    "sections": [
+      {
+        "title": "TradeFlow Web · planned",
+        "text": "Browser access could provide shared records, remote work, supported-device access and centralized updates. Availability depends on hosting, connectivity and operational controls.",
+        "items": []
+      },
+      {
+        "title": "TradeFlow Desktop · planned",
+        "text": "Billing counters may prefer installed software and printer or scanner integration. Evaluate PWA, Electron, Tauri, a locally hosted ERP with launcher, or native development after hardware and deployment requirements are known.",
+        "items": []
+      },
+      {
+        "title": "Offline is a separate engineering project",
+        "text": "Offline operation needs local storage, synchronization, duplicate prevention, conflict rules, recovery, encryption and update handling. Two devices selling the last item need a defined resolution policy.",
+        "items": []
+      },
+      {
+        "title": "Future product ecosystem",
+        "text": "TradeFlow core connects to web, desktop and mobile access. Optional branches include Tally, CRM, HR/payroll, manufacturing, ecommerce, barcode systems, customer/supplier portals, reporting and automation. None are implemented integrations.",
+        "items": []
+      },
+      {
+        "title": "Customization process",
+        "text": "Requirement → analysis → feasibility → quotation and approval → design → development → testing → deployment → training and support. Estimate each change separately; a standard subscription does not imply unlimited customization.",
+        "items": []
+      }
+    ]
+  },
+  "support": {
+    "title": "Software works when people can use it.",
+    "eyebrow": "IMPLEMENTATION & SUPPORT",
+    "intro": "TheBackends proposes implementation, training and support alongside software. Service scope and availability must be agreed before commercial launch.",
+    "sections": [
+      {
+        "title": "Implementation journey",
+        "text": "Consultation → requirements → relevant demonstration → proposal/quotation → configuration → migration → deployment → training → user acceptance testing → controlled go-live → support.",
+        "items": []
+      },
+      {
+        "title": "Configure and migrate carefully",
+        "text": "Set company, financial year, products, parties, invoice numbering and roles. Import only approved products, contacts, opening quantities and balances. Reconcile stock and ledgers to source records; obtain sign-off before activation.",
+        "items": []
+      },
+      {
+        "title": "Training by role",
+        "text": "Practice with fictional data before working with approved customer information.",
+        "items": [
+          "Owner and manager|Review dashboards, dues, performance and staff activity.",
+          "Sales executive|Create customers, quotes, invoices, payments and printed documents.",
+          "Purchase executive|Create suppliers, orders, bills and returns.",
+          "Warehouse executive|Receive accepted goods and review adjustments/movements.",
+          "Accountant|Review ledgers, vouchers, allocations and reconciliation.",
+          "Administrator|Configure settings, roles and backup/recovery procedures."
+        ]
+      },
+      {
+        "title": "Technical support",
+        "text": "Proposed scope includes troubleshooting, bug fixes, configuration, updates, access assistance, database support, backup/recovery, reports and integrations. Support depends on the agreed plan.",
+        "items": []
+      },
+      {
+        "title": "Optional IT support",
+        "text": "Desktop installation, printers and invoice layouts, barcode scanners, local network assistance, supported device configuration, remote troubleshooting and infrastructure consultation require separate scope.",
+        "items": []
+      },
+      {
+        "title": "Support workflow",
+        "text": "Issue reported → ticket created → impact reviewed → troubleshooting → resolution and testing → customer confirmation → closure. A bug is a defect in agreed behavior; a change or feature request changes that behavior.",
+        "items": []
+      },
+      {
+        "title": "Plans and responsibilities",
+        "text": "Proposed options: Standard, Priority, Annual Maintenance Contract and Custom Business Support. An SLA defines agreed service measures; an AMC covers defined maintenance over a year. No 24/7, response-time or unlimited on-site promise is made.",
+        "items": []
+      },
+      {
+        "title": "Before commercial launch",
+        "text": "Agree licensing, data ownership, privacy, customer responsibilities, scope, renewals, cancellation, export, backup policy, customization charges and continuity. Obtain professional legal and accounting review.",
+        "items": []
+      }
+    ]
+  },
+  "proposal": {
+    "title": "A practical proposal for connected trade.",
+    "eyebrow": "MANAGEMENT PROPOSAL",
+    "intro": "Decision requested: approve research and a narrowly scoped MVP discovery phase, not a production launch.",
+    "sections": [
+      {
+        "title": "Executive summary",
+        "text": "TradeFlow ERP by TheBackends proposes connected purchasing, inventory, sales, payments and accounting for Indian wholesale SMEs. This blueprint demonstrates the workflow with fictional data. Demand, pricing and production readiness are not established.",
+        "items": []
+      },
+      {
+        "title": "Business problem and proposed solution",
+        "text": "Separate notebooks and spreadsheets can hide stock errors and unpaid invoices. Shared master records, traceable documents and consistent reports aim to improve visibility and staff coordination.",
+        "items": []
+      },
+      {
+        "title": "Initial customer and MVP",
+        "text": "Select one simple wholesale segment, such as electrical supplies. Include login, company setup, roles, products, customers, suppliers, purchases, inventory, sales, payments, basic accounting and reports. Exclude manufacturing, payroll, advanced AI, complex warehouses, full mobile apps, live Tally sync and automatic GST filing.",
+        "items": []
+      },
+      {
+        "title": "Learning and development requirements",
+        "text": "A PHP developer needs business and double-entry knowledge, reviewed GST requirements, database transactions, security, tests and deployment skills. Allocate time for customer interviews, design, accounting review, engineering, QA and documentation.",
+        "items": []
+      },
+      {
+        "title": "Technical architecture and delivery",
+        "text": "Current: Core PHP MVC, JSON and browser-local demo, rendered to static HTML. Proposed production: Laravel/MySQL business services, secure web/API access and operational backups. The illustrative 26-week plan ends in a controlled pilot, subject to evidence and team capacity.",
+        "items": []
+      },
+      {
+        "title": "Commercial positioning",
+        "text": "Validate usability, scoped customization, flexible deployment, implementation and training as potential differentiators. Established competitors already offer capable solutions. Sample subscriptions and setup charges are hypotheses, not commitments.",
+        "items": []
+      },
+      {
+        "title": "Web, desktop and customer services",
+        "text": "Start with the deployment mode confirmed by interviews. Desktop/offline work needs separate engineering. Plan migration, configuration, role training, UAT, support and optional printer/network assistance with explicit scope.",
+        "items": []
+      },
+      {
+        "title": "Risks and mitigation",
+        "text": "Manage uncertainty before expanding scope.",
+        "items": [
+          "Competition and unverified demand|Interview customers and test paid willingness before a full build.",
+          "Accounting and GST complexity|Review posting rules and current requirements with a qualified accountant.",
+          "Security and customer trust|Test isolation, authorization, audit trails and restoration before pilot use.",
+          "Development time and maintenance cost|Limit MVP scope; measure effort and reserve support capacity.",
+          "Acquisition cost|Measure pilot conversion, support effort and retention.",
+          "Desktop synchronization|Defer offline capability until conflicts and recovery are designed.",
+          "Incorrect requirements|Use observed workflows, prototypes and signed acceptance criteria."
+        ]
+      },
+      {
+        "title": "Expected deliverables",
+        "text": "Reviewed requirements, clickable prototype, conceptual data design, limited production MVP, regression tests, deployment/recovery guides, migration checks and training materials. Expand only from verified customer feedback.",
+        "items": []
+      },
+      {
+        "title": "Management decisions and next steps",
+        "text": "Approve research; select an industry; interview customers; validate problems; agree MVP; review accounting; approve architecture and resources; build the limited MVP; conduct a controlled pilot; then decide on expansion.",
+        "items": []
+      }
+    ]
+  },
+  "documentation": {
+    "title": "Understand the project in one place.",
+    "eyebrow": "PROJECT DOCUMENTATION",
+    "intro": "A guide to the current website and its limitations.",
+    "sections": [
+      {
+        "title": "What is implemented",
+        "text": "A PHP MVC renderer serves the public routes and generates the same views as static HTML. Native JavaScript powers the shared fictional ERP store, calculators, search, learning and presentation.",
+        "items": []
+      },
+      {
+        "title": "How the code is organized",
+        "text": "app contains core routing, controllers, models and views. data holds JSON content. public contains the entry point and browser assets. scripts builds/validates; tests checks behavior; docs explains local development and deployment.",
+        "items": []
+      },
+      {
+        "title": "Demo assumptions",
+        "text": "Single browser, INR, whole units, fixed standard product cost, line-level rounding and illustrative tax rates. No real login, bank transfer, tax filing, server persistence, simultaneous users or statutory financial statements.",
+        "items": []
+      },
+      {
+        "title": "Editing and extension",
+        "text": "Edit data/pages.json and data/learning.json for prose. Add a route in config/routes.php and a view only for a new layout. Keep calculations in prototype modules and all persisted changes behind the store transaction boundary.",
+        "items": []
+      },
+      {
+        "title": "Delivery checklist",
+        "text": "Run PHP syntax/tests, the static builder and output validation. Test core transactions and browser interactions before publication. Configure GitHub Pages to use GitHub Actions. The repository contains detailed Windows/WAMP and deployment guides.",
+        "items": []
+      }
+    ]
+  }
+}

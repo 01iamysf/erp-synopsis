@@ -1,0 +1,1457 @@
+{
+  "version": 1,
+  "company": {
+    "name": "Meridian Electricals",
+    "year": "2026–27",
+    "currency": "INR",
+    "invoicePrefix": "INV",
+    "notifications": true
+  },
+  "products": [
+    {
+      "id": "PR-001",
+      "name": "LED Bulb · 9W",
+      "sku": "LED-009",
+      "cost": 8500,
+      "price": 12500,
+      "category": "Lighting",
+      "unit": "pcs",
+      "taxRate": 0,
+      "reorder": 20,
+      "hsn": "",
+      "description": "",
+      "status": "Active"
+    },
+    {
+      "id": "PR-002",
+      "name": "LED Panel · 18W",
+      "sku": "PNL-018",
+      "cost": 32000,
+      "price": 46500,
+      "category": "Lighting",
+      "unit": "pcs",
+      "taxRate": 0,
+      "reorder": 15,
+      "hsn": "",
+      "description": "",
+      "status": "Active"
+    },
+    {
+      "id": "PR-003",
+      "name": "Modular Switch · 6A",
+      "sku": "SW-006",
+      "cost": 4500,
+      "price": 7200,
+      "category": "Switchgear",
+      "unit": "pcs",
+      "taxRate": 0,
+      "reorder": 30,
+      "hsn": "",
+      "description": "",
+      "status": "Active"
+    },
+    {
+      "id": "PR-004",
+      "name": "Copper Wire · 90m",
+      "sku": "WR-090",
+      "cost": 185000,
+      "price": 235000,
+      "category": "Cables",
+      "unit": "pcs",
+      "taxRate": 0,
+      "reorder": 10,
+      "hsn": "",
+      "description": "",
+      "status": "Active"
+    },
+    {
+      "id": "PR-005",
+      "name": "MCB · Single Pole",
+      "sku": "MCB-032",
+      "cost": 16500,
+      "price": 24000,
+      "category": "Protection",
+      "unit": "pcs",
+      "taxRate": 0,
+      "reorder": 15,
+      "hsn": "",
+      "description": "",
+      "status": "Active"
+    },
+    {
+      "id": "PR-006",
+      "name": "Extension Board · 4 Way",
+      "sku": "EXT-004",
+      "cost": 24000,
+      "price": 36500,
+      "category": "Accessories",
+      "unit": "pcs",
+      "taxRate": 0,
+      "reorder": 10,
+      "hsn": "",
+      "description": "",
+      "status": "Active"
+    },
+    {
+      "id": "PR-007",
+      "name": "LED Tube Light · 20W",
+      "sku": "TUB-020",
+      "cost": 15500,
+      "price": 22500,
+      "category": "Lighting",
+      "unit": "pcs",
+      "taxRate": 0,
+      "reorder": 20,
+      "hsn": "",
+      "description": "",
+      "status": "Active"
+    },
+    {
+      "id": "PR-008",
+      "name": "Ceiling Fan · 1200mm",
+      "sku": "FAN-120",
+      "cost": 145000,
+      "price": 195000,
+      "category": "Appliances",
+      "unit": "pcs",
+      "taxRate": 0,
+      "reorder": 8,
+      "hsn": "",
+      "description": "",
+      "status": "Active"
+    }
+  ],
+  "customers": [
+    {
+      "id": "CU-001",
+      "name": "Aarav Hardware",
+      "phone": "00000 00000",
+      "gstin": "",
+      "city": "Pune",
+      "address": "",
+      "terms": "30 days",
+      "status": "Active"
+    },
+    {
+      "id": "CU-002",
+      "name": "Brightline Stores",
+      "phone": "00000 00001",
+      "gstin": "",
+      "city": "Mumbai",
+      "address": "",
+      "terms": "30 days",
+      "status": "Active"
+    },
+    {
+      "id": "CU-003",
+      "name": "City Electricals",
+      "phone": "00000 00002",
+      "gstin": "",
+      "city": "Nashik",
+      "address": "",
+      "terms": "30 days",
+      "status": "Active"
+    },
+    {
+      "id": "CU-004",
+      "name": "Northstar Traders",
+      "phone": "00000 00003",
+      "gstin": "",
+      "city": "Nagpur",
+      "address": "",
+      "terms": "30 days",
+      "status": "Active"
+    },
+    {
+      "id": "CU-005",
+      "name": "Sunrise Retail",
+      "phone": "00000 00004",
+      "gstin": "",
+      "city": "Thane",
+      "address": "",
+      "terms": "30 days",
+      "status": "Active"
+    }
+  ],
+  "suppliers": [
+    {
+      "id": "SU-001",
+      "name": "Lumina Supply Co.",
+      "phone": "00000 00100",
+      "gstin": "",
+      "city": "Pune",
+      "address": "",
+      "terms": "30 days",
+      "status": "Active"
+    },
+    {
+      "id": "SU-002",
+      "name": "Circuit Wholesale",
+      "phone": "00000 00101",
+      "gstin": "",
+      "city": "Mumbai",
+      "address": "",
+      "terms": "30 days",
+      "status": "Active"
+    },
+    {
+      "id": "SU-003",
+      "name": "Atlas Cable Works",
+      "phone": "00000 00102",
+      "gstin": "",
+      "city": "Surat",
+      "address": "",
+      "terms": "30 days",
+      "status": "Active"
+    }
+  ],
+  "orders": [
+    {
+      "id": "PO-001",
+      "date": "2026-06-05",
+      "supplier": "SU-001",
+      "reference": "",
+      "terms": "30 days",
+      "items": [
+        {
+          "product": "PR-001",
+          "quantity": 70,
+          "rate": 8500,
+          "cost": 8500,
+          "discount": 0,
+          "taxRate": 0,
+          "base": 595000,
+          "tax": 0,
+          "total": 595000
+        }
+      ],
+      "base": 595000,
+      "tax": 0,
+      "total": 595000
+    },
+    {
+      "id": "PO-002",
+      "date": "2026-07-05",
+      "supplier": "SU-002",
+      "reference": "",
+      "terms": "30 days",
+      "items": [
+        {
+          "product": "PR-002",
+          "quantity": 80,
+          "rate": 32000,
+          "cost": 32000,
+          "discount": 0,
+          "taxRate": 0,
+          "base": 2560000,
+          "tax": 0,
+          "total": 2560000
+        }
+      ],
+      "base": 2560000,
+      "tax": 0,
+      "total": 2560000
+    },
+    {
+      "id": "PO-003",
+      "date": "2026-08-05",
+      "supplier": "SU-003",
+      "reference": "",
+      "terms": "30 days",
+      "items": [
+        {
+          "product": "PR-003",
+          "quantity": 90,
+          "rate": 4500,
+          "cost": 4500,
+          "discount": 0,
+          "taxRate": 0,
+          "base": 405000,
+          "tax": 0,
+          "total": 405000
+        }
+      ],
+      "base": 405000,
+      "tax": 0,
+      "total": 405000
+    },
+    {
+      "id": "PO-004",
+      "date": "2026-09-05",
+      "supplier": "SU-001",
+      "reference": "",
+      "terms": "30 days",
+      "items": [
+        {
+          "product": "PR-001",
+          "quantity": 100,
+          "rate": 8500,
+          "cost": 8500,
+          "discount": 0,
+          "taxRate": 0,
+          "base": 850000,
+          "tax": 0,
+          "total": 850000
+        }
+      ],
+      "base": 850000,
+      "tax": 0,
+      "total": 850000
+    },
+    {
+      "id": "PO-005",
+      "date": "2026-10-05",
+      "supplier": "SU-002",
+      "reference": "",
+      "terms": "30 days",
+      "items": [
+        {
+          "product": "PR-002",
+          "quantity": 110,
+          "rate": 32000,
+          "cost": 32000,
+          "discount": 0,
+          "taxRate": 0,
+          "base": 3520000,
+          "tax": 0,
+          "total": 3520000
+        }
+      ],
+      "base": 3520000,
+      "tax": 0,
+      "total": 3520000
+    },
+    {
+      "id": "PO-006",
+      "date": "2026-11-05",
+      "supplier": "SU-003",
+      "reference": "",
+      "terms": "30 days",
+      "items": [
+        {
+          "product": "PR-003",
+          "quantity": 120,
+          "rate": 4500,
+          "cost": 4500,
+          "discount": 0,
+          "taxRate": 0,
+          "base": 540000,
+          "tax": 0,
+          "total": 540000
+        }
+      ],
+      "base": 540000,
+      "tax": 0,
+      "total": 540000
+    },
+    {
+      "id": "PO-007",
+      "date": "2026-11-27",
+      "supplier": "SU-001",
+      "reference": "",
+      "terms": "30 days",
+      "items": [
+        {
+          "product": "PR-006",
+          "quantity": 40,
+          "rate": 24000,
+          "cost": 24000,
+          "discount": 0,
+          "taxRate": 0,
+          "base": 960000,
+          "tax": 0,
+          "total": 960000
+        },
+        {
+          "product": "PR-008",
+          "quantity": 20,
+          "rate": 145000,
+          "cost": 145000,
+          "discount": 0,
+          "taxRate": 0,
+          "base": 2900000,
+          "tax": 0,
+          "total": 2900000
+        }
+      ],
+      "base": 3860000,
+      "tax": 0,
+      "total": 3860000
+    }
+  ],
+  "receipts": [
+    {
+      "id": "GRN-001",
+      "date": "2026-06-05",
+      "order": "PO-001",
+      "supplier": "SU-001",
+      "product": "PR-001",
+      "quantity": 70,
+      "cost": 8500,
+      "base": 595000,
+      "tax": 0,
+      "total": 595000
+    },
+    {
+      "id": "GRN-002",
+      "date": "2026-07-05",
+      "order": "PO-002",
+      "supplier": "SU-002",
+      "product": "PR-002",
+      "quantity": 80,
+      "cost": 32000,
+      "base": 2560000,
+      "tax": 0,
+      "total": 2560000
+    },
+    {
+      "id": "GRN-003",
+      "date": "2026-08-05",
+      "order": "PO-003",
+      "supplier": "SU-003",
+      "product": "PR-003",
+      "quantity": 90,
+      "cost": 4500,
+      "base": 405000,
+      "tax": 0,
+      "total": 405000
+    },
+    {
+      "id": "GRN-004",
+      "date": "2026-09-05",
+      "order": "PO-004",
+      "supplier": "SU-001",
+      "product": "PR-001",
+      "quantity": 100,
+      "cost": 8500,
+      "base": 850000,
+      "tax": 0,
+      "total": 850000
+    },
+    {
+      "id": "GRN-005",
+      "date": "2026-10-05",
+      "order": "PO-005",
+      "supplier": "SU-002",
+      "product": "PR-002",
+      "quantity": 110,
+      "cost": 32000,
+      "base": 3520000,
+      "tax": 0,
+      "total": 3520000
+    },
+    {
+      "id": "GRN-006",
+      "date": "2026-11-05",
+      "order": "PO-006",
+      "supplier": "SU-003",
+      "product": "PR-003",
+      "quantity": 120,
+      "cost": 4500,
+      "base": 540000,
+      "tax": 0,
+      "total": 540000
+    }
+  ],
+  "bills": [
+    {
+      "id": "BILL-001",
+      "date": "2026-06-05",
+      "order": "PO-001",
+      "supplier": "SU-001",
+      "product": "PR-001",
+      "quantity": 70,
+      "cost": 8500,
+      "base": 595000,
+      "tax": 0,
+      "total": 595000,
+      "receipt": "GRN-001",
+      "reference": "DEMO-SUP-1"
+    },
+    {
+      "id": "BILL-002",
+      "date": "2026-07-05",
+      "order": "PO-002",
+      "supplier": "SU-002",
+      "product": "PR-002",
+      "quantity": 80,
+      "cost": 32000,
+      "base": 2560000,
+      "tax": 0,
+      "total": 2560000,
+      "receipt": "GRN-002",
+      "reference": "DEMO-SUP-2"
+    },
+    {
+      "id": "BILL-003",
+      "date": "2026-08-05",
+      "order": "PO-003",
+      "supplier": "SU-003",
+      "product": "PR-003",
+      "quantity": 90,
+      "cost": 4500,
+      "base": 405000,
+      "tax": 0,
+      "total": 405000,
+      "receipt": "GRN-003",
+      "reference": "DEMO-SUP-3"
+    },
+    {
+      "id": "BILL-004",
+      "date": "2026-09-05",
+      "order": "PO-004",
+      "supplier": "SU-001",
+      "product": "PR-001",
+      "quantity": 100,
+      "cost": 8500,
+      "base": 850000,
+      "tax": 0,
+      "total": 850000,
+      "receipt": "GRN-004",
+      "reference": "DEMO-SUP-4"
+    },
+    {
+      "id": "BILL-005",
+      "date": "2026-10-05",
+      "order": "PO-005",
+      "supplier": "SU-002",
+      "product": "PR-002",
+      "quantity": 110,
+      "cost": 32000,
+      "base": 3520000,
+      "tax": 0,
+      "total": 3520000,
+      "receipt": "GRN-005",
+      "reference": "DEMO-SUP-5"
+    },
+    {
+      "id": "BILL-006",
+      "date": "2026-11-05",
+      "order": "PO-006",
+      "supplier": "SU-003",
+      "product": "PR-003",
+      "quantity": 120,
+      "cost": 4500,
+      "base": 540000,
+      "tax": 0,
+      "total": 540000,
+      "receipt": "GRN-006",
+      "reference": "DEMO-SUP-6"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "QT-001",
+      "date": "2026-11-27",
+      "due": "2026-12-27",
+      "customer": "CU-004",
+      "items": [
+        {
+          "product": "PR-001",
+          "quantity": 15,
+          "rate": 12500,
+          "cost": 8500,
+          "discount": 0,
+          "taxRate": 0,
+          "base": 187500,
+          "tax": 0,
+          "total": 187500
+        }
+      ],
+      "base": 187500,
+      "tax": 0,
+      "total": 187500,
+      "posted": false,
+      "status": "Draft",
+      "quote": null
+    }
+  ],
+  "invoices": [
+    {
+      "id": "INV-001",
+      "date": "2026-06-12",
+      "due": "2026-06-28",
+      "customer": "CU-001",
+      "items": [
+        {
+          "product": "PR-001",
+          "quantity": 20,
+          "rate": 12500,
+          "cost": 8500,
+          "discount": 0,
+          "taxRate": 0,
+          "base": 250000,
+          "tax": 0,
+          "total": 250000
+        }
+      ],
+      "base": 250000,
+      "tax": 0,
+      "total": 250000,
+      "posted": true,
+      "status": "Posted",
+      "quote": null
+    },
+    {
+      "id": "INV-002",
+      "date": "2026-07-12",
+      "due": "2026-07-28",
+      "customer": "CU-002",
+      "items": [
+        {
+          "product": "PR-002",
+          "quantity": 23,
+          "rate": 46500,
+          "cost": 32000,
+          "discount": 0,
+          "taxRate": 0,
+          "base": 1069500,
+          "tax": 0,
+          "total": 1069500
+        }
+      ],
+      "base": 1069500,
+      "tax": 0,
+      "total": 1069500,
+      "posted": true,
+      "status": "Posted",
+      "quote": null
+    },
+    {
+      "id": "INV-003",
+      "date": "2026-08-12",
+      "due": "2026-08-28",
+      "customer": "CU-003",
+      "items": [
+        {
+          "product": "PR-003",
+          "quantity": 26,
+          "rate": 7200,
+          "cost": 4500,
+          "discount": 0,
+          "taxRate": 0,
+          "base": 187200,
+          "tax": 0,
+          "total": 187200
+        }
+      ],
+      "base": 187200,
+      "tax": 0,
+      "total": 187200,
+      "posted": true,
+      "status": "Posted",
+      "quote": null
+    },
+    {
+      "id": "INV-004",
+      "date": "2026-09-12",
+      "due": "2026-09-28",
+      "customer": "CU-004",
+      "items": [
+        {
+          "product": "PR-001",
+          "quantity": 29,
+          "rate": 12500,
+          "cost": 8500,
+          "discount": 0,
+          "taxRate": 0,
+          "base": 362500,
+          "tax": 0,
+          "total": 362500
+        }
+      ],
+      "base": 362500,
+      "tax": 0,
+      "total": 362500,
+      "posted": true,
+      "status": "Posted",
+      "quote": null
+    },
+    {
+      "id": "INV-005",
+      "date": "2026-10-12",
+      "due": "2026-10-28",
+      "customer": "CU-005",
+      "items": [
+        {
+          "product": "PR-002",
+          "quantity": 32,
+          "rate": 46500,
+          "cost": 32000,
+          "discount": 0,
+          "taxRate": 0,
+          "base": 1488000,
+          "tax": 0,
+          "total": 1488000
+        }
+      ],
+      "base": 1488000,
+      "tax": 0,
+      "total": 1488000,
+      "posted": true,
+      "status": "Posted",
+      "quote": null
+    },
+    {
+      "id": "INV-006",
+      "date": "2026-11-12",
+      "due": "2026-11-28",
+      "customer": "CU-001",
+      "items": [
+        {
+          "product": "PR-003",
+          "quantity": 35,
+          "rate": 7200,
+          "cost": 4500,
+          "discount": 0,
+          "taxRate": 0,
+          "base": 252000,
+          "tax": 0,
+          "total": 252000
+        }
+      ],
+      "base": 252000,
+      "tax": 0,
+      "total": 252000,
+      "posted": true,
+      "status": "Posted",
+      "quote": null
+    },
+    {
+      "id": "INV-007",
+      "date": "2026-11-25",
+      "due": "2026-12-15",
+      "customer": "CU-001",
+      "items": [
+        {
+          "product": "PR-004",
+          "quantity": 2,
+          "rate": 235000,
+          "cost": 185000,
+          "discount": 0,
+          "taxRate": 0,
+          "base": 470000,
+          "tax": 0,
+          "total": 470000
+        }
+      ],
+      "base": 470000,
+      "tax": 0,
+      "total": 470000,
+      "posted": true,
+      "status": "Posted",
+      "quote": null
+    },
+    {
+      "id": "INV-008",
+      "date": "2026-11-26",
+      "due": "2026-12-15",
+      "customer": "CU-002",
+      "items": [
+        {
+          "product": "PR-005",
+          "quantity": 3,
+          "rate": 24000,
+          "cost": 16500,
+          "discount": 0,
+          "taxRate": 0,
+          "base": 72000,
+          "tax": 0,
+          "total": 72000
+        }
+      ],
+      "base": 72000,
+      "tax": 0,
+      "total": 72000,
+      "posted": true,
+      "status": "Posted",
+      "quote": null
+    },
+    {
+      "id": "INV-009",
+      "date": "2026-11-27",
+      "due": "2026-12-15",
+      "customer": "CU-003",
+      "items": [
+        {
+          "product": "PR-006",
+          "quantity": 4,
+          "rate": 36500,
+          "cost": 24000,
+          "discount": 0,
+          "taxRate": 0,
+          "base": 146000,
+          "tax": 0,
+          "total": 146000
+        }
+      ],
+      "base": 146000,
+      "tax": 0,
+      "total": 146000,
+      "posted": true,
+      "status": "Posted",
+      "quote": null
+    }
+  ],
+  "payments": [
+    {
+      "id": "PAY-001",
+      "date": "2026-06-05",
+      "reference": "BILL-001",
+      "party": "SU-001",
+      "amount": 357000,
+      "direction": "disbursement",
+      "refund": false,
+      "mode": "Bank transfer",
+      "notes": ""
+    },
+    {
+      "id": "PAY-002",
+      "date": "2026-06-15",
+      "reference": "INV-001",
+      "party": "CU-001",
+      "amount": 125000,
+      "direction": "receipt",
+      "refund": false,
+      "mode": "UPI",
+      "notes": ""
+    },
+    {
+      "id": "PAY-003",
+      "date": "2026-07-05",
+      "reference": "BILL-002",
+      "party": "SU-002",
+      "amount": 1536000,
+      "direction": "disbursement",
+      "refund": false,
+      "mode": "Bank transfer",
+      "notes": ""
+    },
+    {
+      "id": "PAY-004",
+      "date": "2026-07-15",
+      "reference": "INV-002",
+      "party": "CU-002",
+      "amount": 534750,
+      "direction": "receipt",
+      "refund": false,
+      "mode": "UPI",
+      "notes": ""
+    },
+    {
+      "id": "PAY-005",
+      "date": "2026-08-05",
+      "reference": "BILL-003",
+      "party": "SU-003",
+      "amount": 243000,
+      "direction": "disbursement",
+      "refund": false,
+      "mode": "Bank transfer",
+      "notes": ""
+    },
+    {
+      "id": "PAY-006",
+      "date": "2026-08-15",
+      "reference": "INV-003",
+      "party": "CU-003",
+      "amount": 93600,
+      "direction": "receipt",
+      "refund": false,
+      "mode": "UPI",
+      "notes": ""
+    },
+    {
+      "id": "PAY-007",
+      "date": "2026-09-05",
+      "reference": "BILL-004",
+      "party": "SU-001",
+      "amount": 510000,
+      "direction": "disbursement",
+      "refund": false,
+      "mode": "Bank transfer",
+      "notes": ""
+    },
+    {
+      "id": "PAY-008",
+      "date": "2026-09-15",
+      "reference": "INV-004",
+      "party": "CU-004",
+      "amount": 181250,
+      "direction": "receipt",
+      "refund": false,
+      "mode": "UPI",
+      "notes": ""
+    },
+    {
+      "id": "PAY-009",
+      "date": "2026-10-05",
+      "reference": "BILL-005",
+      "party": "SU-002",
+      "amount": 2112000,
+      "direction": "disbursement",
+      "refund": false,
+      "mode": "Bank transfer",
+      "notes": ""
+    },
+    {
+      "id": "PAY-010",
+      "date": "2026-10-15",
+      "reference": "INV-005",
+      "party": "CU-005",
+      "amount": 744000,
+      "direction": "receipt",
+      "refund": false,
+      "mode": "UPI",
+      "notes": ""
+    },
+    {
+      "id": "PAY-011",
+      "date": "2026-11-05",
+      "reference": "BILL-006",
+      "party": "SU-003",
+      "amount": 324000,
+      "direction": "disbursement",
+      "refund": false,
+      "mode": "Bank transfer",
+      "notes": ""
+    },
+    {
+      "id": "PAY-012",
+      "date": "2026-11-15",
+      "reference": "INV-006",
+      "party": "CU-001",
+      "amount": 126000,
+      "direction": "receipt",
+      "refund": false,
+      "mode": "UPI",
+      "notes": ""
+    }
+  ],
+  "salesReturns": [],
+  "purchaseReturns": [],
+  "movements": [
+    {
+      "product": "PR-001",
+      "quantity": 24,
+      "reference": "OPEN-PR-001",
+      "date": "2026-06-01"
+    },
+    {
+      "product": "PR-002",
+      "quantity": 12,
+      "reference": "OPEN-PR-002",
+      "date": "2026-06-01"
+    },
+    {
+      "product": "PR-003",
+      "quantity": 120,
+      "reference": "OPEN-PR-003",
+      "date": "2026-06-01"
+    },
+    {
+      "product": "PR-004",
+      "quantity": 18,
+      "reference": "OPEN-PR-004",
+      "date": "2026-06-01"
+    },
+    {
+      "product": "PR-005",
+      "quantity": 42,
+      "reference": "OPEN-PR-005",
+      "date": "2026-06-01"
+    },
+    {
+      "product": "PR-006",
+      "quantity": 8,
+      "reference": "OPEN-PR-006",
+      "date": "2026-06-01"
+    },
+    {
+      "product": "PR-007",
+      "quantity": 32,
+      "reference": "OPEN-PR-007",
+      "date": "2026-06-01"
+    },
+    {
+      "product": "PR-008",
+      "quantity": 6,
+      "reference": "OPEN-PR-008",
+      "date": "2026-06-01"
+    },
+    {
+      "product": "PR-001",
+      "quantity": 70,
+      "reference": "GRN-001",
+      "date": "2026-06-05"
+    },
+    {
+      "product": "PR-001",
+      "quantity": -20,
+      "reference": "INV-001",
+      "date": "2026-06-12"
+    },
+    {
+      "product": "PR-002",
+      "quantity": 80,
+      "reference": "GRN-002",
+      "date": "2026-07-05"
+    },
+    {
+      "product": "PR-002",
+      "quantity": -23,
+      "reference": "INV-002",
+      "date": "2026-07-12"
+    },
+    {
+      "product": "PR-003",
+      "quantity": 90,
+      "reference": "GRN-003",
+      "date": "2026-08-05"
+    },
+    {
+      "product": "PR-003",
+      "quantity": -26,
+      "reference": "INV-003",
+      "date": "2026-08-12"
+    },
+    {
+      "product": "PR-001",
+      "quantity": 100,
+      "reference": "GRN-004",
+      "date": "2026-09-05"
+    },
+    {
+      "product": "PR-001",
+      "quantity": -29,
+      "reference": "INV-004",
+      "date": "2026-09-12"
+    },
+    {
+      "product": "PR-002",
+      "quantity": 110,
+      "reference": "GRN-005",
+      "date": "2026-10-05"
+    },
+    {
+      "product": "PR-002",
+      "quantity": -32,
+      "reference": "INV-005",
+      "date": "2026-10-12"
+    },
+    {
+      "product": "PR-003",
+      "quantity": 120,
+      "reference": "GRN-006",
+      "date": "2026-11-05"
+    },
+    {
+      "product": "PR-003",
+      "quantity": -35,
+      "reference": "INV-006",
+      "date": "2026-11-12"
+    },
+    {
+      "product": "PR-004",
+      "quantity": -2,
+      "reference": "INV-007",
+      "date": "2026-11-25"
+    },
+    {
+      "product": "PR-005",
+      "quantity": -3,
+      "reference": "INV-008",
+      "date": "2026-11-26"
+    },
+    {
+      "product": "PR-006",
+      "quantity": -4,
+      "reference": "INV-009",
+      "date": "2026-11-27"
+    }
+  ],
+  "journal": [
+    {
+      "date": "2026-06-01",
+      "reference": "OPEN-PR-001",
+      "debit": "Inventory",
+      "credit": "Opening equity",
+      "amount": 204000
+    },
+    {
+      "date": "2026-06-01",
+      "reference": "OPEN-PR-002",
+      "debit": "Inventory",
+      "credit": "Opening equity",
+      "amount": 384000
+    },
+    {
+      "date": "2026-06-01",
+      "reference": "OPEN-PR-003",
+      "debit": "Inventory",
+      "credit": "Opening equity",
+      "amount": 540000
+    },
+    {
+      "date": "2026-06-01",
+      "reference": "OPEN-PR-004",
+      "debit": "Inventory",
+      "credit": "Opening equity",
+      "amount": 3330000
+    },
+    {
+      "date": "2026-06-01",
+      "reference": "OPEN-PR-005",
+      "debit": "Inventory",
+      "credit": "Opening equity",
+      "amount": 693000
+    },
+    {
+      "date": "2026-06-01",
+      "reference": "OPEN-PR-006",
+      "debit": "Inventory",
+      "credit": "Opening equity",
+      "amount": 192000
+    },
+    {
+      "date": "2026-06-01",
+      "reference": "OPEN-PR-007",
+      "debit": "Inventory",
+      "credit": "Opening equity",
+      "amount": 496000
+    },
+    {
+      "date": "2026-06-01",
+      "reference": "OPEN-PR-008",
+      "debit": "Inventory",
+      "credit": "Opening equity",
+      "amount": 870000
+    },
+    {
+      "date": "2026-06-05",
+      "reference": "GRN-001",
+      "debit": "Inventory",
+      "credit": "Goods received not invoiced",
+      "amount": 595000
+    },
+    {
+      "date": "2026-06-05",
+      "reference": "BILL-001",
+      "debit": "Goods received not invoiced",
+      "credit": "Trade payables",
+      "amount": 595000
+    },
+    {
+      "date": "2026-06-05",
+      "reference": "PAY-001",
+      "debit": "Trade payables",
+      "credit": "Bank",
+      "amount": 357000
+    },
+    {
+      "date": "2026-06-12",
+      "reference": "INV-001",
+      "debit": "Cost of goods sold",
+      "credit": "Inventory",
+      "amount": 170000
+    },
+    {
+      "date": "2026-06-12",
+      "reference": "INV-001",
+      "debit": "Trade receivables",
+      "credit": "Sales",
+      "amount": 250000
+    },
+    {
+      "date": "2026-06-15",
+      "reference": "PAY-002",
+      "debit": "Bank",
+      "credit": "Trade receivables",
+      "amount": 125000
+    },
+    {
+      "date": "2026-07-05",
+      "reference": "GRN-002",
+      "debit": "Inventory",
+      "credit": "Goods received not invoiced",
+      "amount": 2560000
+    },
+    {
+      "date": "2026-07-05",
+      "reference": "BILL-002",
+      "debit": "Goods received not invoiced",
+      "credit": "Trade payables",
+      "amount": 2560000
+    },
+    {
+      "date": "2026-07-05",
+      "reference": "PAY-003",
+      "debit": "Trade payables",
+      "credit": "Bank",
+      "amount": 1536000
+    },
+    {
+      "date": "2026-07-12",
+      "reference": "INV-002",
+      "debit": "Cost of goods sold",
+      "credit": "Inventory",
+      "amount": 736000
+    },
+    {
+      "date": "2026-07-12",
+      "reference": "INV-002",
+      "debit": "Trade receivables",
+      "credit": "Sales",
+      "amount": 1069500
+    },
+    {
+      "date": "2026-07-15",
+      "reference": "PAY-004",
+      "debit": "Bank",
+      "credit": "Trade receivables",
+      "amount": 534750
+    },
+    {
+      "date": "2026-08-05",
+      "reference": "GRN-003",
+      "debit": "Inventory",
+      "credit": "Goods received not invoiced",
+      "amount": 405000
+    },
+    {
+      "date": "2026-08-05",
+      "reference": "BILL-003",
+      "debit": "Goods received not invoiced",
+      "credit": "Trade payables",
+      "amount": 405000
+    },
+    {
+      "date": "2026-08-05",
+      "reference": "PAY-005",
+      "debit": "Trade payables",
+      "credit": "Bank",
+      "amount": 243000
+    },
+    {
+      "date": "2026-08-12",
+      "reference": "INV-003",
+      "debit": "Cost of goods sold",
+      "credit": "Inventory",
+      "amount": 117000
+    },
+    {
+      "date": "2026-08-12",
+      "reference": "INV-003",
+      "debit": "Trade receivables",
+      "credit": "Sales",
+      "amount": 187200
+    },
+    {
+      "date": "2026-08-15",
+      "reference": "PAY-006",
+      "debit": "Bank",
+      "credit": "Trade receivables",
+      "amount": 93600
+    },
+    {
+      "date": "2026-09-05",
+      "reference": "GRN-004",
+      "debit": "Inventory",
+      "credit": "Goods received not invoiced",
+      "amount": 850000
+    },
+    {
+      "date": "2026-09-05",
+      "reference": "BILL-004",
+      "debit": "Goods received not invoiced",
+      "credit": "Trade payables",
+      "amount": 850000
+    },
+    {
+      "date": "2026-09-05",
+      "reference": "PAY-007",
+      "debit": "Trade payables",
+      "credit": "Bank",
+      "amount": 510000
+    },
+    {
+      "date": "2026-09-12",
+      "reference": "INV-004",
+      "debit": "Cost of goods sold",
+      "credit": "Inventory",
+      "amount": 246500
+    },
+    {
+      "date": "2026-09-12",
+      "reference": "INV-004",
+      "debit": "Trade receivables",
+      "credit": "Sales",
+      "amount": 362500
+    },
+    {
+      "date": "2026-09-15",
+      "reference": "PAY-008",
+      "debit": "Bank",
+      "credit": "Trade receivables",
+      "amount": 181250
+    },
+    {
+      "date": "2026-10-05",
+      "reference": "GRN-005",
+      "debit": "Inventory",
+      "credit": "Goods received not invoiced",
+      "amount": 3520000
+    },
+    {
+      "date": "2026-10-05",
+      "reference": "BILL-005",
+      "debit": "Goods received not invoiced",
+      "credit": "Trade payables",
+      "amount": 3520000
+    },
+    {
+      "date": "2026-10-05",
+      "reference": "PAY-009",
+      "debit": "Trade payables",
+      "credit": "Bank",
+      "amount": 2112000
+    },
+    {
+      "date": "2026-10-12",
+      "reference": "INV-005",
+      "debit": "Cost of goods sold",
+      "credit": "Inventory",
+      "amount": 1024000
+    },
+    {
+      "date": "2026-10-12",
+      "reference": "INV-005",
+      "debit": "Trade receivables",
+      "credit": "Sales",
+      "amount": 1488000
+    },
+    {
+      "date": "2026-10-15",
+      "reference": "PAY-010",
+      "debit": "Bank",
+      "credit": "Trade receivables",
+      "amount": 744000
+    },
+    {
+      "date": "2026-11-05",
+      "reference": "GRN-006",
+      "debit": "Inventory",
+      "credit": "Goods received not invoiced",
+      "amount": 540000
+    },
+    {
+      "date": "2026-11-05",
+      "reference": "BILL-006",
+      "debit": "Goods received not invoiced",
+      "credit": "Trade payables",
+      "amount": 540000
+    },
+    {
+      "date": "2026-11-05",
+      "reference": "PAY-011",
+      "debit": "Trade payables",
+      "credit": "Bank",
+      "amount": 324000
+    },
+    {
+      "date": "2026-11-12",
+      "reference": "INV-006",
+      "debit": "Cost of goods sold",
+      "credit": "Inventory",
+      "amount": 157500
+    },
+    {
+      "date": "2026-11-12",
+      "reference": "INV-006",
+      "debit": "Trade receivables",
+      "credit": "Sales",
+      "amount": 252000
+    },
+    {
+      "date": "2026-11-15",
+      "reference": "PAY-012",
+      "debit": "Bank",
+      "credit": "Trade receivables",
+      "amount": 126000
+    },
+    {
+      "date": "2026-11-25",
+      "reference": "INV-007",
+      "debit": "Cost of goods sold",
+      "credit": "Inventory",
+      "amount": 370000
+    },
+    {
+      "date": "2026-11-25",
+      "reference": "INV-007",
+      "debit": "Trade receivables",
+      "credit": "Sales",
+      "amount": 470000
+    },
+    {
+      "date": "2026-11-26",
+      "reference": "INV-008",
+      "debit": "Cost of goods sold",
+      "credit": "Inventory",
+      "amount": 49500
+    },
+    {
+      "date": "2026-11-26",
+      "reference": "INV-008",
+      "debit": "Trade receivables",
+      "credit": "Sales",
+      "amount": 72000
+    },
+    {
+      "date": "2026-11-27",
+      "reference": "INV-009",
+      "debit": "Cost of goods sold",
+      "credit": "Inventory",
+      "amount": 96000
+    },
+    {
+      "date": "2026-11-27",
+      "reference": "INV-009",
+      "debit": "Trade receivables",
+      "credit": "Sales",
+      "amount": 146000
+    }
+  ],
+  "adjustments": [],
+  "activity": [
+    {
+      "id": "ACT-1",
+      "date": "2026-10-12",
+      "label": "Invoice posted",
+      "reference": "INV-005"
+    },
+    {
+      "id": "ACT-2",
+      "date": "2026-11-12",
+      "label": "Invoice posted",
+      "reference": "INV-006"
+    },
+    {
+      "id": "ACT-3",
+      "date": "2026-11-25",
+      "label": "Invoice posted",
+      "reference": "INV-007"
+    },
+    {
+      "id": "ACT-4",
+      "date": "2026-11-26",
+      "label": "Invoice posted",
+      "reference": "INV-008"
+    },
+    {
+      "id": "ACT-5",
+      "date": "2026-11-27",
+      "label": "Invoice posted",
+      "reference": "INV-009"
+    }
+  ]
+}
